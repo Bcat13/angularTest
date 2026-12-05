@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-04",
+"generated": "2026-12-05",
 "jobs": [
 {
 "id": "cms-43694",
@@ -1611,6 +1611,37 @@
 "airport_miles": 10.5,
 "airport_ok": true,
 "first_seen": "2026-08-02"
+},
+{
+"id": "ua-72883",
+"source": "universityaffairs",
+"institution": "Simon Fraser University",
+"department": "",
+"title": "Education - Assistant Professor (Mathematics Education)",
+"position_type": "tenure_track",
+"mathjobs_type": null,
+"city": "",
+"state": "",
+"country": "CA",
+"posted": null,
+"deadline": null,
+"close_date": null,
+"url": "https://universityaffairs.ca/search-jobs/?job_id=72883",
+"apply_url": "https://universityaffairs.ca/search-jobs/?job_id=72883",
+"subject": "",
+"description": "",
+"discipline": "math",
+"subfield": "mathematics education",
+"subfield_ok": false,
+"inst_class": "research_university",
+"inst_match": "exact",
+"liberal_arts": false,
+"lat": 49.2781,
+"lon": -122.9199,
+"nearest_airport": "Pitt Meadows Regional Airport",
+"airport_miles": 10.5,
+"airport_ok": true,
+"first_seen": "2026-12-05"
 },
 {
 "id": "cms-68121",
