@@ -1,18 +1,16 @@
-"""MathJobs.org adapter — uses the official public_job_boards JSON feed.
+"""MathJobs.org adapter — reads the public HTML listing via dukeboard.
 
-Feed docs (from the feed's own hint field): params limit, page, sort_order,
-sort_by, search, all_postings, date_from, date_to, unit_name, tenant_id,
-position_id, xml, csv.
+(The public_job_boards JSON feed answers "ERROR: feature disabled." since
+2026-12-01; see dukeboard.py.)
 """
-import gzip
-import json
 import re
-import urllib.request
 
-FEED = "https://www.mathjobs.org/jobs/public_job_boards?limit=2000&page=1&all_postings=1"
-UA = "JobBoardReader/1.0 (personal use; contact: bcatania13@gmail.com)"
+from . import dukeboard
 
-TAG_RE = re.compile(r"<[^>]+>")
+BASE = "https://www.mathjobs.org"
+LIST_URL = BASE + "/jobs?joblst-0-0------"  # the page's own "all..." link
+DETAIL_PATH = "/jobs/list/"
+
 
 # MathJobs "type" field → our normalized position type
 TYPE_MAP = {
@@ -29,22 +27,6 @@ TYPE_MAP = {
     "BEGIN": "other",
     "Other": None,
 }
-
-
-def _clean_date(s):
-    if not s or s.startswith("0000"):
-        return None
-    return s
-
-
-def _strip_html(s):
-    if not s:
-        return ""
-    s = re.sub(r"<(br|/p|/div|/li)[^>]*>", "\n", s, flags=re.I)
-    s = TAG_RE.sub("", s)
-    s = s.replace("&nbsp;", " ").replace("&amp;", "&").replace("&#x27;", "'")
-    s = s.replace("&lt;", "<").replace("&gt;", ">").replace("&quot;", '"')
-    return re.sub(r"\n{3,}", "\n\n", s).strip()
 
 
 _TEACHING = re.compile(
@@ -94,40 +76,18 @@ def classify_type(mj_type, title):
     return "other"
 
 
-def fetch():
-    req = urllib.request.Request(FEED, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        raw = r.read()
-    if raw[:2] == b"\x1f\x8b":  # server gzips regardless of Accept-Encoding
-        raw = gzip.decompress(raw)
-    data = json.loads(raw)
-    jobs = []
-    for rec in data.get("results", []):
-        if rec.get("country") not in ("US", "CA"):
-            continue
-        title = _strip_html(rec.get("name") or "")
-        jobs.append(
-            {
-                "id": f"mathjobs-{rec['id']}",
-                "source": "mathjobs",
-                "institution": rec.get("univ") or "",
-                "department": rec.get("unit_name") or "",
-                "title": title,
-                "position_type": classify_type(rec.get("type"), title + " " + (rec.get("tag") or "")),
-                "mathjobs_type": rec.get("type"),
-                "city": rec.get("city") or "",
-                "state": rec.get("state") or "",
-                "country": rec.get("country"),
-                "posted": _clean_date(rec.get("open_date_raw")),
-                "deadline": _clean_date((rec.get("deadline_raw") or "")[:10]),
-                "close_date": _clean_date(rec.get("close_date_raw")),
-                "url": rec.get("url"),
-                "apply_url": rec.get("apply") or rec.get("url"),
-                "subject": _strip_html(rec.get("subject") or ""),
-                "description": _strip_html(rec.get("description") or ""),
-            }
+def _us_ca(ad, detail):
+    return detail.get("country") in ("US", "CA")
+
+
+def fetch(budget_s=None):
+    return [
+        dukeboard.to_job(
+            "mathjobs", BASE, DETAIL_PATH, a, d,
+            classify_type(d.get("type"), a["title"] + " " + a["tag"]),
         )
-    return jobs
+        for a, d in dukeboard.fetch_board("mathjobs", BASE, LIST_URL, DETAIL_PATH, _us_ca, budget_s)
+    ]
 
 
 if __name__ == "__main__":

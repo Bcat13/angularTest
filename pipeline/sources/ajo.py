@@ -1,48 +1,29 @@
-"""AcademicJobsOnline adapter — same Duke-built public_job_boards API as MathJobs.
+"""AcademicJobsOnline adapter — same Duke-built board as MathJobs, read via dukeboard.
 
-AJO hosts all disciplines; there is no server-side subject filter, so we pull
-the whole board and keep US/CA records whose subject/title look mathematical.
+AJO hosts all disciplines and its list page doesn't show subjects, so each
+ad's detail page is read once (cached) and we keep US/CA ads whose subject or
+title look mathematical.
 """
-import json
+from . import dukeboard
+from .common import looks_mathy
+from .mathjobs import classify_type
 
-from .common import fetch_url, strip_html, looks_mathy
-from .mathjobs import classify_type, _clean_date
+BASE = "https://academicjobsonline.org"
+LIST_URL = BASE + "/ajo?joblst-0-0-0-0------"  # the page's own "all..." link
+DETAIL_PATH = "/ajo/jobs/"
 
-FEED = "https://academicjobsonline.org/ajo/public_job_boards?limit=2000&page=1&all_postings=1"
+
+def _us_ca_math(ad, detail):
+    return detail.get("country") in ("US", "CA") and (
+        looks_mathy(detail.get("subject", "")) or looks_mathy(ad["title"])
+    )
 
 
-def fetch():
-    data = json.loads(fetch_url(FEED))
-    jobs = []
-    for rec in data.get("results", []):
-        if rec.get("country") not in ("US", "CA"):
-            continue
-        subject = strip_html(rec.get("subject") or "")
-        title = strip_html(rec.get("name") or "")
-        if not (looks_mathy(subject) or looks_mathy(title)):
-            continue
-        jobs.append(
-            {
-                "id": f"ajo-{rec['id']}",
-                "source": "ajo",
-                "institution": rec.get("univ") or "",
-                "department": rec.get("unit_name") or "",
-                "title": title,
-                "position_type": classify_type(rec.get("type"), title),
-                "mathjobs_type": rec.get("type"),
-                "city": rec.get("city") or "",
-                "state": rec.get("state") or "",
-                "country": rec.get("country"),
-                "posted": _clean_date(rec.get("open_date_raw")),
-                "deadline": _clean_date((rec.get("deadline_raw") or "")[:10]),
-                "close_date": _clean_date(rec.get("close_date_raw")),
-                "url": rec.get("url"),
-                "apply_url": rec.get("apply") or rec.get("url"),
-                "subject": subject,
-                "description": strip_html(rec.get("description") or ""),
-            }
-        )
-    return jobs
+def fetch(budget_s=None):
+    return [
+        dukeboard.to_job("ajo", BASE, DETAIL_PATH, a, d, classify_type(d.get("type"), a["title"]))
+        for a, d in dukeboard.fetch_board("ajo", BASE, LIST_URL, DETAIL_PATH, _us_ca_math, budget_s)
+    ]
 
 
 if __name__ == "__main__":

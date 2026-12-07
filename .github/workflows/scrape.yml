@@ -28,14 +28,19 @@ jobs:
 
       - name: Run job pipeline
         run: python3 pipeline/run.py
+        env:
+          # cap per source on new detail-page fetches (5 s apart); normal days
+          # need a few minutes, the first AJO/MathJobs crawl ~95 min
+          DETAIL_BUDGET_S: "6000"
 
       - name: Commit refreshed job data
         run: |
           git config user.name "job-finder-bot"
           git config user.email "actions@github.com"
-          git add site/public/data/jobs.json pipeline/state/seen.json
+          git add site/public/data/jobs.json pipeline/state/seen.json pipeline/state/mathjobs_details.json pipeline/state/ajo_details.json
           git diff --cached --quiet || git commit -m "Daily job data refresh $(date -u +%F)"
-          git push
+          # another run (e.g. one started by a push) may have committed meanwhile
+          git pull --rebase -X theirs -q && git push
         # push events also run this job; the diff check makes it a no-op then
 
       - uses: actions/setup-node@v4
