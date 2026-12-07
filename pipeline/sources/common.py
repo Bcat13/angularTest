@@ -32,7 +32,7 @@ def strip_html(s):
 # positions, even when the hosting department is joint (Math & Stats etc.).
 MATH_KEYWORDS = re.compile(
     r"\bmath|algebra|combinat|geometr|topolog|number theory|analysis|"
-    r"probabilit|dynamical systems|logic|pde|differential equation",
+    r"probabilit|dynamical systems|\blogic|pde|differential equation",  # \b: not "theological"
     re.I,
 )
 

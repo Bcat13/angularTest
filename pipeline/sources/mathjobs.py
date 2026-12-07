@@ -47,6 +47,27 @@ def _strip_html(s):
     return re.sub(r"\n{3,}", "\n\n", s).strip()
 
 
+_TEACHING = re.compile(
+    r"lecturer|instructor|teaching (professor|faculty|assistant prof)|teaching term"
+    r"|professor of (the )?practice|adjunct"
+    r"|charg[ée]e? .{0,25}d.enseignement"
+)
+# contract / casual signals: never promote these to tenure-track
+_NOT_TT = re.compile(
+    r"part[- ]time|limited[- ]term|\bterm (appointment|position)|, term\b"
+    r"|clinical|\bintern\b|\btutor\b"
+)
+# any professor rank, however written: "Assistant Professor", "Asst. Prof.",
+# "Assistant Prof", bare "Professor", "Professorship", French "Professeur(e)"
+_PROFESSOR = re.compile(r"\bprof\b|\bprofess(or|eur)")
+# rank-silent tenure-stream openings: "Faculty Position", "Open Rank",
+# "Faculty, Mathematics", Tier 2 (early-career) Canada Research Chairs
+_FACULTY_OPENING = re.compile(
+    r"faculty (positions?|vacanc|openings?)|\bfaculty\s*[,–-]\s*math|open[- ]rank"
+    r"|tier 2 canada research chair|canada research chair,? tier 2"
+)
+
+
 def classify_type(mj_type, title):
     t = (title or "").lower()
     mapped = TYPE_MAP.get(mj_type or "", None)
@@ -57,12 +78,18 @@ def classify_type(mj_type, title):
         return "postdoc"
     if "visiting" in t:
         return "visiting"
+    # "Non-Tenure-Track ..." contains "tenure-track": check the negation first
+    if re.search(r"non[- ]?tenure", t):
+        return "lecturer"
     if re.search(r"tenure[- ]track|tenured", t):
         return "tenure_track"
-    if re.search(r"lecturer|instructor|teaching (professor|faculty|assistant professor)", t):
+    if _TEACHING.search(t):
         return "lecturer"
     if re.search(r"assistant professor|associate professor|full professor|professor of", t):
-        # untyped professor listings are usually tenure-stream
+        return "tenure_track"
+    # wider rank / opening wording, unless the title says it is contract work
+    if not _NOT_TT.search(t) and (_PROFESSOR.search(t) or _FACULTY_OPENING.search(t)):
+        # untyped professor / faculty listings are usually tenure-stream
         return "tenure_track"
     return "other"
 
