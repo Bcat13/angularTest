@@ -455,19 +455,14 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32180": {
-"country": "Spain",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32181": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
-"32185": {
+"32187": {
 "country": "US",
-"fetched": "2026-12-07",
+"fetched": "2026-12-11",
 "skip": true
 },
 "32191": {
@@ -2258,11 +2253,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32820": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32821": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3322,6 +3312,11 @@
 "fetched": "2026-12-07",
 "skip": true
 },
+"33081": {
+"country": "India",
+"fetched": "2026-12-11",
+"skip": true
+},
 "33082": {
 "country": "Italy",
 "fetched": "2026-12-07",
@@ -4030,11 +4025,6 @@
 },
 "33243": {
 "country": "CA",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33244": {
-"country": "The Republic of",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -5819,6 +5809,16 @@
 "fetched": "2026-12-08",
 "skip": true
 },
+"33634": {
+"country": "US",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33635": {
+"country": "US",
+"fetched": "2026-12-11",
+"skip": true
+},
 "33636": {
 "country": "Turkiye",
 "fetched": "2026-12-10",
@@ -5867,6 +5867,56 @@
 "33646": {
 "country": "Germany",
 "fetched": "2026-12-10",
+"skip": true
+},
+"33647": {
+"country": "US",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33648": {
+"country": "Germany",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33649": {
+"country": "Israel",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33650": {
+"country": "Israel",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33651": {
+"country": "The Republic of",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33652": {
+"country": "US",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33653": {
+"country": "US",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33654": {
+"country": "CA",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33656": {
+"country": "US",
+"fetched": "2026-12-11",
+"skip": true
+},
+"33657": {
+"country": "US",
+"fetched": "2026-12-11",
 "skip": true
 }
 }
