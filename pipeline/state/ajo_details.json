@@ -470,11 +470,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32192": {
-"country": "Japan",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32197": {
 "apply_url": "https://academicjobsonline.org/ajo/jobs/32197/apply",
 "city": "Urbana",
@@ -3128,11 +3123,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33049": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33050": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4761,11 +4751,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33409": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33410": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4783,11 +4768,6 @@
 },
 "33413": {
 "country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33414": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -5350,11 +5330,6 @@
 "skip": true
 },
 "33536": {
-"country": "United Kingdom",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33537": {
 "country": "United Kingdom",
 "fetched": "2026-12-07",
 "skip": true
@@ -5937,6 +5912,11 @@
 "33665": {
 "country": "US",
 "fetched": "2026-12-12",
+"skip": true
+},
+"33667": {
+"country": "Switzerland",
+"fetched": "2026-12-13",
 "skip": true
 }
 }
