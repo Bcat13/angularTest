@@ -385,11 +385,6 @@
 "subject": "Cosmology and Astroparticle Physics / Theoretical Physics; Astrophysics / Black holes, Astrophysics, Computational Astrophysics, Cosmology, Dark Matter, Gravitational Waves, particle astrophysics, Theoretical Astrophysics; Physics / Theoretical Physics, Theoretical Particle Physics, Astroparticle Physics, astrophysics, Astrophysics Theory, Hadron Physics, String Theory, Mathematical Physics, Cosmology, Gravity, Theoretical Astrophysics, Experimental Astrophysics, Astroparticle Physics, High Energy Physics, Particle Astrophysics, particle phenomenology and astroparticle physics, Particle Physics, Quantum Field Theory, Scattering amplitudes, String Theory, string-math, theoretical astroparticle physics, Theoretical Astrophysics, Theoretical high energy physics, quantum gravity; String Theory and Mathematical Physics; High Energy Physics / Theoretical Particle Physics, Higgs physics, LHC, Physics (more...); Astronomy / theoretical; Theoretical Physics / Astrophysics, String theory, Theoretical particle physics; Cosmology/Particle Astrophysics; High-Energy Theory / Astroparticle Physics, Cosmology, Particle Physics, Phenomenology, Quantum Field Theory, String Theory, Theoretical High-Energy, Theoretical Particle Physics",
 "type": "Other"
 },
-"32071": {
-"country": "Sweden",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32079": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -1887,11 +1882,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32736": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32737": {
 "country": "Denmark",
 "fetched": "2026-12-07",
@@ -2091,11 +2081,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32783": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32784": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2149,11 +2134,6 @@
 "skip": true
 },
 "32795": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32796": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -2378,11 +2358,6 @@
 "state": "California",
 "subject": "Mathematics, Statistics, and Computer Science; Quantum Optics; Quantum Information Science; Quantum Condensed Matter Theory; Quantum Computing (more...); Quantum Machine Learning; Electrical Engineering and Computer Science",
 "type": "Postdoctoral"
-},
-"32850": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
 },
 "32852": {
 "country": "Denmark",
@@ -3522,11 +3497,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33131": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33132": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3728,11 +3698,6 @@
 },
 "33171": {
 "country": "CA",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33172": {
-"country": "Japan",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -4038,11 +4003,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33249": {
-"country": "Spain",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33250": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4330,11 +4290,6 @@
 "type": "Tenured/Tenure-track faculty"
 },
 "33311": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33312": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -4973,23 +4928,8 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33458": {
-"country": "",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33459": {
-"country": "",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33460": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33461": {
-"country": "CA",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -5148,11 +5088,6 @@
 "skip": true
 },
 "33491": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33492": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -5729,11 +5664,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33625": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33626": {
 "country": "Turkiye",
 "fetched": "2026-12-08",
@@ -5874,6 +5804,11 @@
 "fetched": "2026-12-11",
 "skip": true
 },
+"33655": {
+"country": "US",
+"fetched": "2026-12-15",
+"skip": true
+},
 "33656": {
 "country": "US",
 "fetched": "2026-12-11",
@@ -5917,6 +5852,56 @@
 "33667": {
 "country": "Switzerland",
 "fetched": "2026-12-13",
+"skip": true
+},
+"33668": {
+"country": "Italy",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33669": {
+"country": "US",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33672": {
+"country": "Russian Federation",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33673": {
+"country": "US",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33676": {
+"country": "US",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33678": {
+"country": "CA",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33679": {
+"country": "US",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33680": {
+"country": "US",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33681": {
+"country": "US",
+"fetched": "2026-12-15",
+"skip": true
+},
+"33682": {
+"country": "US",
+"fetched": "2026-12-15",
 "skip": true
 }
 }
