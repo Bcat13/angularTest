@@ -2081,6 +2081,11 @@
 "fetched": "2026-12-07",
 "skip": true
 },
+"32783": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
 "32784": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2136,6 +2141,11 @@
 "32795": {
 "country": "US",
 "fetched": "2026-12-07",
+"skip": true
+},
+"32796": {
+"country": "US",
+"fetched": "2026-12-16",
 "skip": true
 },
 "32798": {
@@ -2358,6 +2368,11 @@
 "state": "California",
 "subject": "Mathematics, Statistics, and Computer Science; Quantum Optics; Quantum Information Science; Quantum Condensed Matter Theory; Quantum Computing (more...); Quantum Machine Learning; Electrical Engineering and Computer Science",
 "type": "Postdoctoral"
+},
+"32850": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
 },
 "32852": {
 "country": "Denmark",
@@ -5839,6 +5854,11 @@
 "fetched": "2026-12-12",
 "skip": true
 },
+"33663": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
 "33664": {
 "country": "US",
 "fetched": "2026-12-12",
@@ -5862,6 +5882,11 @@
 "33669": {
 "country": "US",
 "fetched": "2026-12-15",
+"skip": true
+},
+"33670": {
+"country": "US",
+"fetched": "2026-12-16",
 "skip": true
 },
 "33672": {
@@ -5902,6 +5927,26 @@
 "33682": {
 "country": "US",
 "fetched": "2026-12-15",
+"skip": true
+},
+"33684": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
+"33685": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
+"33686": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
+"33687": {
+"country": "US",
+"fetched": "2026-12-16",
 "skip": true
 }
 }
