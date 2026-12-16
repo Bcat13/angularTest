@@ -14,11 +14,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"26675": {
-"country": "Switzerland",
-"fetched": "2026-12-07",
-"skip": true
-},
 "27103": {
 "country": "Switzerland",
 "fetched": "2026-12-07",
@@ -343,11 +338,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32027": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32039": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -464,18 +454,6 @@
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
-},
-"32197": {
-"apply_url": "https://academicjobsonline.org/ajo/jobs/32197/apply",
-"city": "Urbana",
-"country": "US",
-"deadline": "2026-08-15",
-"description": "The High-Energy Physics (HEP) Group at the University of Illinois Urbana-Champaign (UIUC) invites applications for a Postdoctoral Research Associate with the ATLAS experiment at the Large Hadron Collider. The successful candidate will play a leadership role in searches for physics beyond the Standard Model, machine learning applications, and Phase-2 trigger upgrades. \n\nUIUC is a top 10 U.S. physics university whose HEP program benefits from the National Center for Supercomputing Applications (NCSA) and the Illinois Center for Advanced Study of the Universe (ICASU), providing the candidate with access to world-class computational and AI resources as well as a vibrant physics community and connections with Fermilab and Argonne National Laboratory.\n\nQualified candidates must have a PhD (or equivalent) in particle physics by the time of appointment. Applicants should use academicjobsonline to provide a cover letter, curriculum vitae including a list of publications, a statement of research interests, and arrange for three letters of reference. \n\nFurther information is available at https://physics.illinois.edu/people/directory/profile/benhoob. Inquiries may be addressed to Prof. Ben Hooberman at benhoob@illinois.edu. \n\nApplications received by August 15, 2026 will receive full consideration. Review of applications will continue until the position is filled. The start date is negotiable.\n\nThe University of Illinois System is an equal opportunity employer, including but not limited to disability and/or veteran status, and complies with all applicable state and federal employment mandates. Please visit Required Employment Notices and Posters to view our non-discrimination statement and find additional information about required background checks, sexual harassment/misconduct disclosures, and employment eligibility review through E-Verify.\n\nApplicants with disabilities are encouraged to apply and may request a reasonable accommodation under the Americans with Disabilities Act (2008) to complete the application and/or interview process.",
-"fetched": "2026-12-07",
-"posted": "2026-06-15",
-"state": "Illinois",
-"subject": "Physics / ATLAS, collider physics, Experimental High Energy Physics, Experimental Particle Physics, Experimental Subatomic Physics, Hadron Physics, hep, HEP-Experiment (hep-ex), High Energy Experimental, High Energy Physics, high energy physics or mathematical physics, Particle Experiment (part-ex), Particle Physics; Nuclear Physics / High-Energy Physics; High Energy Physics / accelerator, Experiment, Experimental, LHC, Nuclear Theory, Particle Theory, Physics",
-"type": "Postdoctoral"
 },
 "32198": {
 "country": "Japan",
@@ -1030,11 +1008,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32464": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32467": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -1057,11 +1030,6 @@
 },
 "32476": {
 "country": "CA",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32479": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -1307,11 +1275,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32565": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32566": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -1486,11 +1449,6 @@
 },
 "32619": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32620": {
-"country": "CA",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -2081,11 +2039,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32783": {
-"country": "US",
-"fetched": "2026-12-16",
-"skip": true
-},
 "32784": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2204,11 +2157,6 @@
 "skip": true
 },
 "32810": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32812": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -2414,11 +2362,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32868": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32869": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2513,11 +2456,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32891": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32892": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2540,11 +2478,6 @@
 },
 "32896": {
 "country": "France",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32898": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -2760,21 +2693,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32967": {
-"country": "Australia",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32968": {
-"country": "Turkiye",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32969": {
-"country": "Turkiye",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32970": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2965,18 +2883,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33015": {
-"apply_url": "https://apply.interfolio.com/194056",
-"city": "New Haven",
-"country": "US",
-"deadline": "2027-06-30",
-"description": "Position Description\n\nThe Department of Applied and Computational Mathematics (ACM) in the School of Engineering & Applied Science (SEAS) at Yale University invites applications for a tenure-track faculty position at the rank of Assistant Professor, with an anticipated start date of July 1, 2027.\n\nWe seek candidates from across applied and computational mathematics. Areas of interest include, but are not limited to, numerical analysis and scientific computing; differential equations and mathematical modeling; inverse problems and control; and stochastic methods. We particularly welcome research that advances computational methods, including the use of artificial intelligence and machine learning for discovery in applied mathematics and scientific computing. Research motivated by applications is welcome when its contributions are of broad mathematical or computational significance.\n\nACM builds on Yale's established strengths in applied mathematics and on the University's strong tradition of collaboration across departments and schools. Its home in SEAS places fundamental mathematical research in close interaction with engineering and the applied sciences. The successful candidate will help shape this growing department and build collaborations across Yale.\n\nQualifications\n\nCandidates must hold a PhD or equivalent degree in mathematics, applied mathematics, or a related field at the time of hire. Candidates must have demonstrated originality and outstanding promise in research, with the potential to establish an independent research program. Excellence in teaching and advising is essential, and candidates will be expected to teach at the undergraduate and graduate levels.\n\nApplication Instructions\n\nApplicants should submit a cover letter, a curriculum vitae, a research statement, and a teaching statement through Interfolio (https://apply.interfolio.com/194056). Applicants should also arrange for three confidential letters of recommendation to be submitted through Interfolio.\n\nReview of applications will begin immediately and will continue until the position is filled. Questions may be directed to Eric Michielssen at eric.michielssen@yale.edu.\n\nEqual Employment Opportunity Statement\n\nThe University is committed to basing judgments concerning the admission, education, and employment of individuals upon their qualifications and abilities and seeks to attract to its faculty, staff, and student body qualified persons from a broad range of backgrounds and perspectives.\n\nAdditionally, in accordance with this Policy and as delineated by federal and Connecticut law, Yale does not discriminate in admissions, educational programs, or employment against any individual on account of that individual’s sex; sexual orientation; gender identity or expression; pregnancy, childbirth or related conditions; race; color; national or ethnic origin; religion; age; disability; protected veteran status, or other protected classes as set forth in federal and Connecticut law.\n\nInformation on salary ranges and benefits is available here.\n\nProfessional Conduct Review for New Faculty Hires\n\nThe final candidate, upon acceptance of a contingent offer of employment/faculty appointment, may be required to disclose whether they are, or have been, the subject of any disciplinary proceeding (investigation, hearing, etc.) at previous institutions or employers, and may also be subject to a background screening. Candidates who materially misrepresent information on their resume or other application materials are ineligible for hire/appointment. Final candidates may also be required to sign a release to allow Yale to solicit information regarding any substantiated conduct violations from current and/or past employers.",
-"fetched": "2026-12-07",
-"posted": "2026-10-09",
-"state": "Connecticut",
-"subject": "Applied Mathematics / Machine Learning",
-"type": "Tenured/Tenure-track faculty"
-},
 "33016": {
 "apply_url": "https://apply.interfolio.com/194361",
 "city": "New Haven",
@@ -3018,18 +2924,6 @@
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
-},
-"33025": {
-"apply_url": "https://academicjobsonline.org/ajo/jobs/33025/apply",
-"city": "Cambridge",
-"country": "US",
-"deadline": "2026-12-15",
-"description": "The Physics Department of the Massachusetts Institute of Technology, located in Cambridge, MA, invites applications for a tenure-track faculty position in theoretical high-energy, nuclear, gravitational, and/or quantum physics, beginning July 1, 2027 or as soon as possible thereafter. We encourage applicants doing relevant research at any energy scale, including particle theory in and beyond the Standard Model; nuclear astrophysics; cosmology, dark matter and astroparticle physics; quantum field theory; QCD and strong interactions; string theory, classical and quantum gravity, holography, and mathematical physics; and theoretical quantum information science.\n\r\n\r\nThe successful candidate will be a member of the MIT Center for Theoretical Physics — a Leinweber Institute (CTP-LI). MIT also hosts the NSF Institute for Artificial Intelligence and Fundamental Interactions (IAIFI), which includes many CTP-LI faculty.\n\r\n\r\nFaculty members in the MIT Department of Physics conduct research, teach undergraduate and graduate courses, supervise graduate and undergraduate participation in research, and engage in service to MIT and the broader scientific community. We seek candidates with a strong record of accomplishment in theoretical physics research who are committed to innovation and leadership across all these areas. A Ph.D. in physics or a physics-related discipline is required by the start of employment. Preference will be given to applicants at the Assistant Professor level.\n\r\n\r\nThe application deadline is December 1, 2026. Applicants should submit a curriculum vitae, a list of publications, a statement of research interests and goals (up to 3 pages), and a statement on teaching, mentoring, advising, service and/or activities promoting an inclusive work environment (up to 2 pages) to AcademicJobsOnline.org. Applicants should also arrange for three letters of reference to be uploaded by the deadline. Any inquiries should be directed to Professor Aram Harrow, Search Committee Chair, at ctp-facultysearch@mit.edu.\n\r\n\r\n9 Month Academic Salary Pay Range: $143,000 - $154,000\n\r\n\r\nMIT provides pay ranges representing its good faith estimate of what the Institute reasonably expects to pay for a position at the time of posting. The pay offered to a selected candidate during hiring will be based on factors such as (but not limited to) the scope and responsibilities of the position, the candidate’s work experience and education/training, internal peer equity, and applicable legal requirements. This pay range represents base pay only and does not include any other benefits or compensation.\n\nMIT is an equal opportunity employer. We strongly encourage applications from individuals from all identities and backgrounds. All qualified applicants will receive equitable consideration for employment based on their experience and qualifications and will not be discriminated against on the basis of race, color, sex, sexual orientation, gender identity, pregnancy, religion, disability, age, genetic information, veteran status, or national or ethnic origin. View MIT Policy on Non Discrimination and EEOC’s Know Your Rights.\r\nEmployment is contingent upon the completion of a satisfactory background check, including possible verification of any findings of misconduct (or pending investigations) from prior employers.",
-"fetched": "2026-12-07",
-"posted": "2026-10-09",
-"state": "Massachusetts",
-"subject": "Physics / Astroparticle Physics, Cosmology, Field Theory, String Theory, Theoretical cosmology, Theoretical Particle Physics, Holography and Mathematical Physics, Classical and Quantum Gravity, Theoretical Quantum Information Science, Particle Theory in and Beyond the Standard Model, Nuclear Astrophysics, QCD, Gravitational Theory, High Energy Theory, Quantum Physics",
-"type": "Tenured/Tenure-track faculty"
 },
 "33026": {
 "country": "CA",
@@ -3282,11 +3176,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33079": {
-"country": "Hong Kong",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33080": {
 "country": "China",
 "fetched": "2026-12-07",
@@ -3313,11 +3202,6 @@
 "skip": true
 },
 "33085": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33086": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -3353,11 +3237,6 @@
 "skip": true
 },
 "33093": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33095": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -3676,11 +3555,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33162": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33164": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3988,11 +3862,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33242": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33243": {
 "country": "CA",
 "fetched": "2026-12-07",
@@ -4180,11 +4049,6 @@
 },
 "33288": {
 "country": "The Republic of",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33290": {
-"country": "CA",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -4381,11 +4245,6 @@
 },
 "33330": {
 "country": "CA",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33332": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -4666,11 +4525,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33395": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33396": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4816,11 +4670,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33432": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33433": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4869,11 +4718,6 @@
 "33442": {
 "country": "US",
 "fetched": "2026-12-08",
-"skip": true
-},
-"33444": {
-"country": "US",
-"fetched": "2026-12-07",
 "skip": true
 },
 "33445": {
@@ -5219,11 +5063,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33524": {
-"country": "United Kingdom",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33525": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -5275,11 +5114,6 @@
 "skip": true
 },
 "33535": {
-"country": "United Kingdom",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33536": {
 "country": "United Kingdom",
 "fetched": "2026-12-07",
 "skip": true
@@ -5945,6 +5779,21 @@
 "skip": true
 },
 "33687": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
+"33689": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
+"33690": {
+"country": "US",
+"fetched": "2026-12-16",
+"skip": true
+},
+"33691": {
 "country": "US",
 "fetched": "2026-12-16",
 "skip": true
