@@ -1243,11 +1243,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32558": {
-"country": "not listed here",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32559": {
 "apply_url": null,
 "city": "Ottawa",
@@ -1816,11 +1811,6 @@
 "type": "Tenured/Tenure-track faculty"
 },
 "32728": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32729": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -2512,11 +2502,6 @@
 "skip": true
 },
 "32908": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32909": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -3898,11 +3883,6 @@
 "skip": true
 },
 "33252": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33254": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -5796,6 +5776,26 @@
 "33691": {
 "country": "US",
 "fetched": "2026-12-16",
+"skip": true
+},
+"33692": {
+"country": "France",
+"fetched": "2026-12-17",
+"skip": true
+},
+"33693": {
+"country": "US",
+"fetched": "2026-12-17",
+"skip": true
+},
+"33695": {
+"country": "US",
+"fetched": "2026-12-17",
+"skip": true
+},
+"33696": {
+"country": "France",
+"fetched": "2026-12-17",
 "skip": true
 }
 }
