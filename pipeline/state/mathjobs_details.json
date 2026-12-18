@@ -35,10 +35,6 @@
 "country": "Saudi Arabia",
 "fetched": "2026-12-07"
 },
-"25425": {
-"country": "China",
-"fetched": "2026-12-07"
-},
 "26129": {
 "country": "China",
 "fetched": "2026-12-07"
@@ -125,10 +121,6 @@
 },
 "27798": {
 "country": "China",
-"fetched": "2026-12-07"
-},
-"27861": {
-"country": "Israel",
 "fetched": "2026-12-07"
 },
 "27885": {
@@ -734,18 +726,6 @@
 "28528": {
 "country": "China",
 "fetched": "2026-12-07"
-},
-"28529": {
-"apply_url": "https://www.mathjobs.org/jobs/CMU/28529/apply",
-"city": "Pittsburgh",
-"country": "US",
-"deadline": "2026-12-01",
-"description": "The Department of Mathematical Sciences at Carnegie Mellon University expects to appoint a Shelly Visiting Associate Professor for the 2027-2028 academic year. This position, created through a gift of Eugene P. Shelly, is intended for experienced mathematics faculty members on leave or sabbatical from institutions that focus primarily on teaching. The idea is to give Carnegie Mellon faculty and graduate students an opportunity to improve their teaching skills through interaction with the candidate, while simultaneously providing the candidate with an enriched research experience.\n\r\n\r\nThe Department of Mathematical Sciences is committed to including a broad range of intellectual and cultural perspectives. We welcome faculty applicants who can offer such contributions through their research, teaching and service.\n\r\n\r\nQualifications\n\r\n\r\nSuccessful applicants will be expected to provide evidence of a strong teaching record. Appointment at the level of Visiting Professor may also be considered.\n\r\n\r\nApplication Instructions\n\r\n\r\nApplicants should submit all materials electronically through MathJobs and Interfolio. This includes a cover letter, curriculum vitae, list of publications, a statement describing teaching accomplishments, and three letters of recommendation to be solicited via MathJobs.\n\r\n\r\nReview of applications will begin on December 1, 2026 and continue until the position is filled.\n\r\n\r\n\r\nEqual Employment Opportunity Statement\n\r\n\r\nCarnegie Mellon University is an equal opportunity employer. It does not discriminate in admission, employment, or administration of its programs or activities on the basis of race, color, national origin, sex, disability, age, sexual orientation, gender identity, pregnancy or related condition, family status, marital status, parental status, religion, ancestry, veteran status, or genetic information. Furthermore, Carnegie Mellon University does not discriminate and is required not to discriminate in violation of federal, state, or local laws or executive orders.",
-"fetched": "2026-12-07",
-"posted": null,
-"state": "Pennsylvania",
-"subject": "",
-"type": "Other"
 },
 "28530": {
 "country": "Singapore",
@@ -6142,10 +6122,6 @@
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
 },
-"29396": {
-"country": "United Kingdom",
-"fetched": "2026-12-07"
-},
 "29397": {
 "apply_url": "https://www.mathjobs.org/jobs/UWSAS/29397/apply",
 "city": "Waterloo",
@@ -6855,6 +6831,11 @@
 "state": "Connecticut",
 "subject": "Mathematics",
 "type": "Postdoctoral"
+},
+"29505": {
+"country": "China",
+"fetched": "2026-12-18",
+"skip": true
 },
 "29507": {
 "apply_url": "https://www.mathjobs.org/jobs/PennState/29507/apply",
@@ -8834,11 +8815,6 @@
 "fetched": "2026-12-16",
 "skip": true
 },
-"29740": {
-"country": "Israel",
-"fetched": "2026-12-16",
-"skip": true
-},
 "29741": {
 "apply_url": "https://www.mathjobs.org/jobs/Delaware/29741/apply",
 "city": "Newark",
@@ -8932,5 +8908,90 @@
 "state": "New York",
 "subject": "Mathematics",
 "type": "Non tenure-track faculty"
+},
+"29751": {
+"apply_url": "https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Innovation-Engineer---Institute-for-Computer-Aided-Reasoning-in-Mathematics--ICARM----Office-of-the-Vice-President-for-Research_2025453",
+"city": "Pittsburgh",
+"country": "US",
+"deadline": null,
+"description": "The Institute for Computer-Aided Reasoning in Mathematics (ICARM) is a new NSF Mathematical Sciences Research Institute located at Carnegie Mellon University. Our mission is to:\n\nEmpower mathematicians to take advantage of emerging technologies for mathematical reasoning.\nSupport cross-disciplinary collaboration to explore and extend these technologies.\nEnsure that mathematics and these tools are accessible to a broad audience.\n\nA distinctive feature of ICARM is our Innovation Engineer team—technical staff who work side-by-side with mathematicians and other researchers to build, adapt, and apply tools from all facets of AI to solve concrete problems in mathematical research. Recent advances in these technologies are transforming mathematics, and ICARM plays an important role in supporting the mathematics community during the transition.\n\nWe are seeking Innovation Engineers to join our founding team. You will:\n\nProvide technical support and mentorship to mathematicians learning or applying new reasoning technologies.\nParticipate in ICARM programs such as workshops, summer schools, and collaborative visits.\nMaintain and curate software, datasets, and other resources for the community.\nCollaborate on the design, implementation, and refinement of tools for formal mathematics.\nFoster connections across disciplines, including mathematics, computer science, education, and industry.\nDevelop documentation, tutorials, training materials, and other resources to help others adopt and extend these solutions.\n\nYou might be a good fit if you have experience in one or more of the following:\n\nProof assistants and formalization of mathematics (e.g., Lean, Coq, Isabelle)\nAutomated reasoning for mathematics (e.g., SAT/SMT solvers, first-order theorem provers, constraint solvers, computer algebra systems)\nMachine learning for mathematics (e.g., model architectures for theorem proving, data-driven exploration of mathematical structures and objects)\nExperience in related areas and a passion for mathematical discovery\n\nWe welcome applicants with varied backgrounds: from recent graduates with strong potential to experienced professionals who can lead substantial technical efforts.\n\nAdaptability, excellence, and passion are vital qualities within Carnegie Mellon University. We are in search of a team member who can effectively interact with a varied population of internal and external partners at a high level of integrity. We are looking for someone who shares our values and who will support the mission of the university through their work.\n\nMinimum qualifications:\n\nProficiency in at least one relevant technical domain.\nAbility to work closely with researchers and translate between mathematical goals and technical solutions.\nStrong software engineering skills and familiarity with collaborative development practices.\nStrong expository skills and interest in outreach to the mathematics research community.\nA combination of education and relevant experience demonstrating comparable knowledge may be considered.\n\nPreferred qualifications:\n\nAdvanced degree (MS or PhD) in mathematics, computer science, or a related field—or equivalent practical experience.\nExperience contributing to open-source projects.\nBackground in mathematical research or close collaboration with researchers.\n\nRequirements:\nSuccessful background check\n\nAdditional Information:\nThis is an in-person position based in Pittsburgh, PA, with opportunities for occasional travel to conferences, workshops, and partner sites. Pittsburgh offers an unusually high quality of life for its cost of living, a thriving arts and food scene, beautiful parks and rivers, and a welcoming, collaborative tech community anchored by Carnegie Mellon and the University of Pittsburgh.",
+"fetched": "2026-12-18",
+"posted": "2026-12-17",
+"state": "Pennsylvania",
+"subject": "Formal Methods and Machine Learning for Mathematics",
+"type": "Other"
+},
+"29752": {
+"apply_url": "https://jobs.hr.txstate.edu/hr/postings/59493",
+"city": "San Marcos",
+"country": "US",
+"deadline": "2027-03-20",
+"description": "The Mathematics Department at Texas State University seeks outstanding educators to contribute to its teaching mission by inviting applicants for multiple Assistant Professor of Instruction positions beginning in Fall 2027. An Assistant Professor of Instruction is a full-time, nine-month faculty position in a continuing, promotion eligible track. The instructional faculty appointment is aligned with Texas State University’s commitment to enhancing its capacity and productivity in teaching, learning, and instructional contributions. The primary responsibility and workload of an instructional faculty member is to provide effective teaching. In addition to teaching, appointments may include responsibility for service through course or program coordination, professional outreach, committee membership, and other activities aligned with instructional activities and outcomes.\n\nAbout the Mathematics Department\nThe Department of Mathematics is a growing department that values excellent teaching at every level. Our instructional faculty teach a broad range of undergraduate courses to students in San Marcos, Round Rock, and (partially) online. Faculty have opportunities to coordinate courses, contribute to curriculum development, and adopt and share effective, evidence-based teaching practices. The department also offers a supportive community for faculty interested in teaching innovation and the scholarship of teaching and learning. We are committed to helping students from all backgrounds succeed in mathematics, and we support our instructional faculty through mentoring and university-wide professional development programs.\n\nWhy work at Texas State?\nTexas State University is a large, student-centered public research institution serving more than 40,000+ students across undergraduate, graduate, and doctoral programs in San Marcos and Round Rock. Classified as a Carnegie Doctoral University with High Research Activity (R2), TXST is actively advancing its ambitious Run to R1 strategy, demonstrating sustained growth in research activity, doctoral education, and scholarly impact. \n\nFaculty at TXST join a vibrant academic community of over 5,000 faculty and staff committed to excellence in teaching, research, and service. The university offers a collaborative, supportive environment, and interdisciplinary scholarship. Outstanding research, mentoring a growing student body, and helping shape the future of a rapidly growing research university.\n\nRequired qualifications for the position are:\nA master’s degree or higher in Mathematics, Statistics, Mathematics Education or a closely related field with at least 18 graduate hours in mathematics. Candidates whose degrees is in a closely related field must meet SACS accreditation standards to teach in a mathematics department.\nSignificant undergraduate teaching experience as an instructor of record (or comparable experience).\nDemonstrated competence in teaching mathematics.\nPreferred qualifications are:\nA Ph.D. in Mathematics or related area.\nA documented record of effectiveness in classroom instruction.\nAn ability to contribute to departmental missions related to instruction both in and outside of the classroom.\nAn ability to teach statistics, data science, scientific computing and relevant courses.\nOnly applications submitted through the Texas State University website will be accepted and considered.\nTo be considered for the position,\r\napplicants are required to submit the following application materials through\r\nthe university website, https://jobs.hr.txstate.edu/hr/postings/59493\n\nCover letter,\nCurriculum vitae,\nUnofficial undergraduate and graduate transcripts (all in one document),\nTeaching statement (maximum two pages of text, not including supporting materials such as sample class activities, observation letters, or evaluations), and\nThree letters of recommendation addressing teaching \n\nTo ensure full consideration, all materials listed above should arrive by February 20, 2027. However, we shall continue to accept applications until the close date of March 20, 2027. Please clearly address how you meet all criteria in your application materials.\n\nTexas State University is home to more\r\nthan 44,000 students and 2,000 faculty members in the growing Austin-San\r\nAntonio corridor. A member of the Doctoral Universities: Higher Research\r\nActivity Carnegie classification, the university creates new knowledge, fosters\r\ncultural and economic development, and prepares its growing student population\r\nfor the endless possibilities that await them as citizens of Texas, the nation,\r\nand the world. Bolstered by research with relevance and innovation in creative\r\nand scholarly work in a full range of academic disciplines, Texas State seeks\r\noutstanding candidates for a variety of faculty positions.\n\r\n\r\nTexas State University is committed to\r\na policy of non-discrimination and equal opportunity for all persons regardless\r\nof race, sex, color, religion, national origin or ancestry, age, marital\r\nstatus, disability, veteran status, or any other basis protected by federal or\r\nstate law in employment, educational programs, and activities and admissions.\n\r\n\r\nEmployment with Texas State University\r\nis contingent upon the outcome of record checks and verifications including,\r\nbut not limited to, criminal history, driving records, education records,\r\nemployment verifications, reference checks, and employment eligibility\r\nverifications.\n\r\n\r\nThis position may conduct research on\r\ncritical infrastructure depending on the research focus of a hire. Consistent\r\nwith the requirements of the State of Texas, individuals conducting research on\r\ncritical infrastructure will be subject to pre-employment, and then subsequent\r\nroutine background checks/cybersecurity screenings. Employment will at all\r\ntimes be contingent upon the successful completion of these screenings in\r\naccordance with State and University requirements.",
+"fetched": "2026-12-18",
+"posted": "2026-12-17",
+"state": "Texas",
+"subject": "Analysis, Topology, Algebra, Combinatorics, Statistics, Logic, and Mathematics Education",
+"type": "Non tenure-track faculty"
+},
+"29753": {
+"country": "Sweden",
+"fetched": "2026-12-18",
+"skip": true
+},
+"29754": {
+"apply_url": "https://jobs.hr.txstate.edu/postings/59374",
+"city": "San Marcos",
+"country": "US",
+"deadline": null,
+"description": "The Mathematics Department seeks to develop a pool of candidates for postdoctoral scholars (post-doc) positions in Mathematics and Mathematics Education. For information about the department, visit the Mathematics Department at Texas State University site. \nA post-doc is a professional appointment designed to provide recent doctoral degree recipients with an opportunity to gain experiences and skills that will advance their careers. A post-doc works under the supervision and sponsorship of a regular faculty member, who serves as a mentor to the post-doc, and it is expected that the faculty sponsor will provide an orientation and development plan for the post-doc, impart the realities and variety of careers available to the post-doc, and encourage learning opportunities to broaden the post-doc's aspirations and experiences. The appointment involves substantial and full-time commitment to research, scholarship, teaching, or other professional activities. Eligibility for annual reappointment is contingent upon satisfactory annual performance evaluations during the term period, in addition to continuity of funding and departmental/ school need. For information, please visit: Postdoctoral Scholar Appointments, AA/PPS No. 04.01.24. \n\r\n\r\nRequired qualifications:\n\r\n\r\n\r\n Recently awarded a Ph.D. or equivalent doctorate.\n\r\n\r\nThe Mathematics Department will accept applications from qualified applicants on continual basis. Interested individuals should submit:\n\r\n\r\n\r\n a current CV,\n\r\n Letter of interest outlining specific academic and professional experiences relevant for a post-doc research appointment, \nUnofficial transcripts (all in one document),\nThree letters of recommendation, and \nStatement of research interests. \nOnly applications submitted through the Texas State University website will be accepted and considered: https://jobs.hr.txstate.edu/postings/59374\n\r\n\r\nThe selected candidate will be required to provide official transcripts from the highest degree-granting institution. \nWhy work at Texas State University?\nTexas State University is a large, student-centered public research institution serving more than 40,000 students across undergraduate, graduate, and doctoral programs in San Marcos and Round Rock. Classified as a Carnegie Doctoral University with High Research Activity (R2), TXST is actively advancing its ambitious Run to R1 strategy, demonstrating sustained growth in research activity, doctoral education, and scholarly impact.\n\nFaculty at TXST join a vibrant academic community of over 5,000 faculty and staff committed to excellence in teaching, research, and service. The university offers a collaborative, supportive environment, and interdisciplinary scholarship. Outstanding faculty are drawn to TXST for the opportunity to make a meaningful impact—advancing research, mentoring a growing student body, and helping shape the future of a rapidly growing research university.",
+"fetched": "2026-12-18",
+"posted": "2026-12-17",
+"state": "Texas",
+"subject": "Research in Mathematics and/or Mathematics Education",
+"type": "Postdoctoral"
+},
+"29755": {
+"apply_url": "https://www.mathjobs.org/jobs/Stanford/29755/apply",
+"city": "Stanford",
+"country": "US",
+"deadline": "2027-02-19",
+"description": "DEPARTMENT OF MATHEMATICS\r\nSTANFORD UNIVERSITY \n\nThe Department of Mathematics at Stanford University seeks to hire one full-time Lecturer. The initial appointment may be one or two years, beginning in September 2027; with the possibility of reappointment for an additional one or two years. Outstanding candidates from any field of mathematics are encouraged to apply.\n\nCandidates are expected to show demonstrated excellence in teaching and will be expected to teach courses primarily at the undergraduate level. They must have received the PhD prior to the start of the appointment, but not before 2020. \n\nApplicants should send a CV and list of publications; brief statement of teaching experience, along with any supporting information (all teaching evaluations, teaching awards, etc.) which indicate teaching ability; three letters of reference that speak to your suitability or excellence in teaching. A research statement can be included but is not required. \n\nFor information on Stanford Mathematics, visit our website: mathematics.stanford.edu \n\nApplications and letters should be submitted online at www.mathjobs.org\r\nApplications will be evaluated on an ongoing basis, based on date of submission. Please submit applications by 9:00pm PDT on February 19, 2027 for priority consideration. Applications can be received after February 19 and will be reviewed as needed. \n\nThe expected salary range for this position is $94,000 - $102,000 annually. \n\nStanford University provides pay ranges representing its good faith estimate of what the university reasonably expects to pay for a position upon hire. The pay offered to a selected candidate will be determined based on factors such as (but not limited to) the scope and responsibilities of the position, the qualifications of the selected candidate, departmental budget availability, internal equity, geographic location and external market pay for comparable jobs. \n\nStanford is an equal employment opportunity and affirmative action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law. Stanford welcomes applications from all who would bring additional dimensions to the University’s research, teaching and clinical missions. \n\nConsistent with its obligations under the law, the University will provide reasonable accommodations to applicants and employees with disabilities. Applicants requiring a reasonable accommodation for any part of the application or hiring process should contact disability.access@stanford.edu.",
+"fetched": "2026-12-18",
+"posted": "2026-12-17",
+"state": "California",
+"subject": "Mathematics",
+"type": "Teaching stream faculty"
+},
+"29756": {
+"country": "Czechia",
+"fetched": "2026-12-18",
+"skip": true
+},
+"29757": {
+"country": "Sweden",
+"fetched": "2026-12-18",
+"skip": true
+},
+"29758": {
+"country": "Germany",
+"fetched": "2026-12-18",
+"skip": true
+},
+"29759": {
+"country": "Germany",
+"fetched": "2026-12-18",
+"skip": true
+},
+"29760": {
+"apply_url": "https://www.mathjobs.org/jobs/BUMA/29760/apply",
+"city": "Boston",
+"country": "US",
+"deadline": "2027-01-08",
+"description": "The Department of Mathematics and Statistics at Boston University invites applications for a three-year postdoctoral position in the field of Number Theory. The appointment involves teaching three undergraduate or graduate courses per year, and the starting salary for this position will be $67,500. \nPlease submit a cover letter, CV, research statement, and teaching statement online to mathjobs.org, and arrange for the online submission to the same address for four recommendation letters, one of which addresses teaching. \nApplication deadline: January 8, 2027. Pending final administrative and budgetary approval, the appointment will start on July 1, 2027.\nSince its founding in 1839, Boston University has embraced a mission of openness and access, becoming one of the ﬁrst universities in the nation to welcome all students of ability regardless of race, gender, or creed. That tradition shapes our enduring commitment to academic freedom, free inquiry, and the robust exchange of ideas. Please visit https://www.bu.edu/values/ to learn more about our shared values.\n\nWe seek scholars who will contribute to our community of teachers and researchers through excellence in innovative scholarship, engaged teaching, and participation in the intellectual life of the University. Boston University provides an environment where faculty and students work together across disciplines, perspectives, and experiences to advance knowledge and address society’s most pressing challenges.\nBoston University is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, gender, age, national origin, ethnicity, disability, veteran status, or any other characteristic protected by law or identified in the University’s Notice of Non-Discrimination. Retaliation is also prohibited. We are a VEVRAA Federal Contractor. Under Massachusetts law, we may not require or administer a lie detector test as a condition of employment or continued employment. \nBoston University, consistent with the AAU’s Principles on Preventing Sexual Harassment, conducts background checks for final candidates for certain faculty and staff positions. As part of this process, we ask current and past employers of the last seven years whether there has been a substantiated finding of sexual misconduct under their policies. To move forward, final candidates must complete and sign an “Authorization to Release Information” form after receiving an offer to enable this background check.",
+"fetched": "2026-12-18",
+"posted": "2026-12-18",
+"state": "Massachusetts",
+"subject": "Mathematics/Statistics, Number Theory",
+"type": "Postdoctoral"
 }
 }

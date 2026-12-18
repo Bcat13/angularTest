@@ -460,11 +460,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32202": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32208": {
 "country": "Taiwan",
 "fetched": "2026-12-07",
@@ -718,11 +713,6 @@
 "subject": "Artificial Intelligence / Computer Science, Machine Learning, Robotics; Computational Science and Engineering; Engineering / Operations Research, Computational Science and Engineering, Cyber-Physical Systems, Electrical and Computer Engineering, Electrical Engineering, Engineering, Industrial Engineering, Management Science and Engineering, Mechanical Engineering, Robotics, Systems Engineering; Mechanical Engineering / Engineering, Robotics, Robotics and Autonomous Systems; Computer Science / Mathematics, Statistics and Computer Science",
 "type": "Tenured & Senior faculty"
 },
-"32327": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32333": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -909,11 +899,6 @@
 "skip": true
 },
 "32410": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32412": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -4228,6 +4213,11 @@
 "fetched": "2026-12-07",
 "skip": true
 },
+"33332": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
 "33333": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4608,6 +4598,11 @@
 "33421": {
 "country": "US",
 "fetched": "2026-12-07",
+"skip": true
+},
+"33422": {
+"country": "US",
+"fetched": "2026-12-18",
 "skip": true
 },
 "33423": {
@@ -5718,6 +5713,11 @@
 "fetched": "2026-12-15",
 "skip": true
 },
+"33677": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
 "33678": {
 "country": "CA",
 "fetched": "2026-12-15",
@@ -5796,6 +5796,91 @@
 "33696": {
 "country": "France",
 "fetched": "2026-12-17",
+"skip": true
+},
+"33697": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33698": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33699": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33700": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33701": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33702": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33703": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33704": {
+"country": "China",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33705": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33706": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33707": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33708": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33709": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33711": {
+"country": "China",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33712": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33713": {
+"country": "US",
+"fetched": "2026-12-18",
+"skip": true
+},
+"33714": {
+"country": "US",
+"fetched": "2026-12-18",
 "skip": true
 }
 }
