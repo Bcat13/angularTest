@@ -497,11 +497,6 @@
 "subject": "Mathematics",
 "type": "Tenured/Tenure-track faculty"
 },
-"32233": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32234": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3136,11 +3131,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33089": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33090": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3177,11 +3167,6 @@
 "skip": true
 },
 "33099": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33101": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -3744,11 +3729,6 @@
 },
 "33232": {
 "country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33233": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -5158,6 +5138,11 @@
 "fetched": "2026-12-07",
 "skip": true
 },
+"33570": {
+"country": "US",
+"fetched": "2026-12-22",
+"skip": true
+},
 "33571": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -5713,6 +5698,11 @@
 "fetched": "2026-12-17",
 "skip": true
 },
+"33694": {
+"country": "The Republic of",
+"fetched": "2026-12-22",
+"skip": true
+},
 "33695": {
 "country": "US",
 "fetched": "2026-12-17",
@@ -5848,6 +5838,11 @@
 "fetched": "2026-12-21",
 "skip": true
 },
+"33724": {
+"country": "Australia",
+"fetched": "2026-12-22",
+"skip": true
+},
 "33725": {
 "country": "Japan",
 "fetched": "2026-12-21",
@@ -5871,6 +5866,31 @@
 "33729": {
 "country": "US",
 "fetched": "2026-12-21",
+"skip": true
+},
+"33731": {
+"country": "US",
+"fetched": "2026-12-22",
+"skip": true
+},
+"33732": {
+"country": "US",
+"fetched": "2026-12-22",
+"skip": true
+},
+"33733": {
+"country": "US",
+"fetched": "2026-12-22",
+"skip": true
+},
+"33734": {
+"country": "Sweden",
+"fetched": "2026-12-22",
+"skip": true
+},
+"33735": {
+"country": "US",
+"fetched": "2026-12-22",
 "skip": true
 }
 }
