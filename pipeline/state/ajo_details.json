@@ -475,11 +475,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32228": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32230": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -1028,11 +1023,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32511": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32512": {
 "country": "Singapore",
 "fetched": "2026-12-07",
@@ -1465,11 +1455,6 @@
 "state": "Illinois",
 "subject": "Physics / Artificial Intelligence, Quantum Computation, Quantum Information, Complex Quantum Systems, Computational Materials Sciences, Computational physics, Condensed Matter, Condensed Matter Physics, Condensed Matter Physics; Condensed Matter Theory; Computational Physics; X-ray Spectroscopy; Electronic Structure; Ultrafast Dynamics, Condensed Matter Theory, condensed matter theory, theoretical physics, quantum photonic theory, AMO theory, Fundamental Quantum Science, Hard Condensed Matter Theory, Hybrid Quantum Systems, Lattice Field Theory, Lattice QCD, many-body quantum geometry; altermagnetism; cavity quantum science; quantum non-equilibrium processes; Casimir physics , Material Science, Materials Science, Materials Sciences, materials theory, materials theory;, materials-related physics, Mathematical Physics, non-equilibrium many-body, Non-equilibrium quantum physics, QCD, quant-ph, Quantum Computation, Quantum Computing, Quantum Condensed Matter Theory, Quantum Control, Quantum criticality and phase transitions, Quantum Devices and Sensing, Quantum Dynamics, Quantum error correction, Quantum Field Theory, Quantum Hall effect, Quantum Hydrodynamics, Quantum Information, Quantum Information Physics, Quantum Information Processing and Communication, Quantum Information Science, quantum information theory, quantum information theory and atomic experimental physics, quantum information/computation, Quantum Machine Learning, Quantum magnetism and spin liquids, Quantum magnetism, quantum phase transitions, Quantum many-body structure and their manipulation, Quantum Materials, Quantum matter and devices, Quantum Optics, Quantum Optics and Quantum Science, Quantum phase transitions, Quantum Physics, Quantum Scienc, Quantum Science, Quantum Science + Quantum Information Science + Quantum Optics + Theoretical Physics, Quantum Sensing, Quantum Sensors, Quantum Simulation, Quantum Technology, Quantum Transport, Quantum transport in low-dimensional systems, Quantum Transport in topological phases, scanning tunneling microscopy, Scattering amplitudes, single- and multicomponent quantum hydrodynamics, Soft Condensed Matter Physics, Soft Condensed Matter Theory, Statistical physics of classical and quantum systems, Theoretical condensed matter physics, Field theory, Quantum information theory, Theoretical Physics, Interdisciplinary applications, Superconducing Quantum Circuits, theoretical condensed matter physics, Theoretical condensed matter physics; high energy physics or mathematical physics; Condensed Matter Theory, Theoretical Quantum Condensed Matter; Condensed Matter Physics / cond-mat-th, Condensed matter physics, Condensed Matter Physics, Electronic Structure, Strongly Correlated Materials, Condensed Matter Theory, condensed matter theory; ultracold quantum gases, Quantum Condensed Matter Theory, Quantum Information, Theoretical Condensed Matter, Theoretical Condensed Matter Physics, Theoretical Condensed Matter Physics/ Quantum Condensed Matter Theory/ Superconductivity/ strongly correlated electrons/ Topology, Theory; Quantum Information Science / quantum computing, Theoretical Quantum Science",
 "type": "Postdoctoral"
-},
-"32642": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
 },
 "32643": {
 "country": "US",
@@ -3157,11 +3142,6 @@
 "skip": true
 },
 "33097": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33098": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -5891,6 +5871,51 @@
 "33735": {
 "country": "US",
 "fetched": "2026-12-22",
+"skip": true
+},
+"33736": {
+"country": "US",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33737": {
+"country": "US",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33738": {
+"country": "US",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33739": {
+"country": "China",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33740": {
+"country": "Italy",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33741": {
+"country": "Israel",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33742": {
+"country": "US",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33743": {
+"country": "Sweden",
+"fetched": "2026-12-23",
+"skip": true
+},
+"33744": {
+"country": "US",
+"fetched": "2026-12-23",
 "skip": true
 }
 }
