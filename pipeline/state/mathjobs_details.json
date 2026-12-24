@@ -735,10 +735,6 @@
 "country": "China",
 "fetched": "2026-12-07"
 },
-"28541": {
-"country": "China",
-"fetched": "2026-12-07"
-},
 "28542": {
 "apply_url": "https://www.mathjobs.org/jobs/2289/28542/apply",
 "city": "Chicago",
@@ -765,18 +761,6 @@
 "posted": "2026-07-01",
 "state": "Texas",
 "subject": "Mathematics and Statistics",
-"type": "Non tenure-track faculty"
-},
-"28545": {
-"apply_url": "https://www.mathjobs.org/jobs/3759/28545/apply",
-"city": "Evansville",
-"country": "US",
-"deadline": null,
-"description": "The Department of Mathematics at University of Evansville invites applications for a Visiting Assistant Professor beginning August 1, 2026. \n\nResponsibilities \nThe successful applicant will teach approximately 24 credit hours of undergraduate mathematics and statistics courses during the 2026-2027 academic year and actively contribute to departmental activities. Applicants should demonstrate a strong commitment to excellence in teaching and advising undergraduates. \n\nQualifications \nCandidates must hold, or be near completion of, a Ph.D. (or ABD status) in statistics, data science, or a closely related field OR a Ph.D. (or ABD status) in mathematics plus significant experience in statistics or a related field is required. Documented excellence in teaching undergraduate math or statistics courses is expected. Additional desirable qualifications include experience with computer programming, proficiency in or familiarity with R and/or Python, knowledge of big data methodologies and machine learning techniques. \n\nUniversity \nThe University of Evansville is an independent, comprehensive, selective admissions university recognized for excellence in its core liberal arts and sciences curriculum and professional programs. Enrollment is approximately 2,400. The University owns and operates Harlaxton College, located in a magnificent manor in Lincolnshire, England. The University is designated as a “Changemaker Campus” by Ashoka U. \n\nThe University of Evansville operates under a nondiscriminatory policy with regard to race, color, gender, gender identity and expression, sexual orientation, creed or religion, national origin, age, disability, veteran status, and all federally protected groups/classes. Minorities and underrepresented groups are encouraged to apply. \n\nCommunity\nLocated in southwestern Indiana along the banks of the Ohio River, Evansville is Indiana’s third-largest city and is the regional hub for the Tri-State area. The city’s population is 116,000 and the metropolitan area’s population is approximately 315,000. One of the attractive features of the area is its low cost-of-living index. \n\nInstructions for applying\nTo apply, submit your letter of application, curriculum vitae, statement of teaching philosophy, copies of graduate transcripts, and three letters of recommendation (at least one of which addresses teaching). The letter of application may be addressed to the Search Committee. Review of applications will begin immediately and continue until the position is filled.",
-"fetched": "2026-12-07",
-"posted": "2026-06-23",
-"state": "Indiana",
-"subject": "",
 "type": "Non tenure-track faculty"
 },
 "28549": {
@@ -2937,18 +2921,6 @@
 "state": "Ohio",
 "subject": "",
 "type": "Non tenure-track faculty"
-},
-"28960": {
-"apply_url": "https://statistics.wharton.upenn.edu/recruiting/facultypositions",
-"city": "Philadelphia",
-"country": "US",
-"deadline": "2026-12-23",
-"description": "The Department of Statistics and Data Science of the Wharton School, University of Pennsylvania, is seeking applicants for full-time, tenure-track faculty position at the Assistant Professor or Associate Professor level. Applicants must show outstanding capacity and achievement in research, as well as excellent teaching and communication skills. Applicants must have a Ph.D. (expected completion by June 30, 2028, is acceptable) from an accredited institution. The appointment is expected to begin July 1, 2027.\n\r\n\r\nPlease visit our website, https://statistics.wharton.upenn.edu/recruiting/facultypositions, for a description of the department and a link to submit a CV and other relevant materials. Any questions can be sent to statistics.recruit@wharton.upenn.edu.\n\r\n\r\nFor full consideration, candidates are encouraged to have all required application documents submitted by November 15, 2026.\n\r\n\r\nThe University of Pennsylvania is an equal opportunity employer. Candidates are considered for employment without regard to race, color, sex, sexual orientation, religion, creed, national origin (including shared ancestry or ethnic characteristics), citizenship status, age, disability, veteran status or any class protected under applicable federal, state, or local law.",
-"fetched": "2026-12-07",
-"posted": "2026-09-18",
-"state": "Pennsylvania",
-"subject": "Statistics and Data Science",
-"type": "Tenured/Tenure-track faculty"
 },
 "28962": {
 "apply_url": "https://mines.wd1.myworkdayjobs.com/Mines_Careers/job/Colorado/Post-Doctoral-Teaching-Fellow--Applied-Mathematics-and-Statistics_JR109629",
@@ -5553,30 +5525,6 @@
 "29337": {
 "country": "Israel",
 "fetched": "2026-12-07"
-},
-"29338": {
-"apply_url": "https://careers.cse-cst.gc.ca/en/careers/strategic-machine-learning-researcher-CA-254181-en/",
-"city": "Ottawa",
-"country": "CA",
-"deadline": "2026-12-23",
-"description": "The Tutte Institute for Mathematics and Computing (TIMC) is a government research institute housed within CSE. TIMC’s mission is to conduct strategic research that has an impact on the most important scientific challenges faced by the Canadian security and intelligence community and its international partners. TIMC delivers on this mission through a research program in foundational mathematics and computer science, with concentrations in cryptology and machine learning research.\n\nTIMC is seeking highly qualified researchers to contribute to the Foundations of Machine Learning research area.\n\nStrategic Researchers at TIMC work on a variety of complex challenges and they draw on a variety of tools including deep mathematical theory and cutting-edge computational resources. Success in this role requires adaptability, creativity, and a passion for advancing knowledge.\n\nKey responsibilities:\n\n-Conduct high-quality research toward TIMC research focus topics.\n-Identify research problems and projects in alignment with CSE’s research strategy.\n-Work collaboratively with colleagues at TIMC, across CSE, and with external partners.\n-Disseminate research results through technical reports, presentations, peer-reviewed publications, and software contributions.\n-Maintain situational awareness in research developments and provide advice and guidance to clients and decision-makers.",
-"fetched": "2026-12-07",
-"posted": "2026-10-23",
-"state": "Ontario",
-"subject": "",
-"type": "Other"
-},
-"29339": {
-"apply_url": "https://careers.cse-cst.gc.ca/en/careers/strategic-cryptologic-researcher-CA-254182-en/",
-"city": "Ottawa",
-"country": "CA",
-"deadline": "2026-12-23",
-"description": "The Tutte Institute for Mathematics and Computing (TIMC) is a government research institute housed within CSE. TIMC’s\r\n mission is to conduct strategic research that has an impact on the most\r\n important scientific challenges faced by the Canadian security and \r\nintelligence community and its international partners. TIMC\r\n delivers on this mission through a research program in foundational \r\nmathematics and computer science, with concentrations in cryptology and \r\nmachine learning research.\n\r\nTIMC is seeking highly qualified researchers to contribute to the Mathematical Foundations of Cryptography research area\n\r\nStrategic Researchers at TIMC\r\n work on a variety of complex challenges and they draw on a variety of \r\ntools including deep mathematical theory and cutting-edge computational \r\nresources. Success in this role requires adaptability, creativity, and a\r\n passion for advancing knowledge.\n\r\nKey Responsibilities:\n\r\nConduct high-quality research toward TIMC research focus topics.\nIdentify research problems and projects in alignment with CSE’s research strategy.\nWork collaboratively with colleagues at TIMC, across CSE, and with external partners.\nDisseminate research results through technical reports, presentations, peer-reviewed publications, and software contributions.\nMaintain situational awareness in research developments and provide advice and guidance to clients and decision-makers.",
-"fetched": "2026-12-07",
-"posted": "2026-10-23",
-"state": "Ontario",
-"subject": "",
-"type": "Other"
 },
 "29340": {
 "apply_url": "https://www.mathjobs.org/jobs/UNCCH/29340/apply",

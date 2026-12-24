@@ -114,11 +114,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"30989": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "31056": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -476,28 +471,6 @@
 "skip": true
 },
 "32230": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32232": {
-"apply_url": "https://academicjobsonline.org/ajo/jobs/32232/apply",
-"city": "Quebec",
-"country": "CA",
-"deadline": "2026-11-01",
-"description": "Professor position in algebra (Representation Theory) \n\nThe Department of Mathematics and Statistics at Université Laval invites applications for a faculty position in mathematics, specializing in algebra and number theory. While applications from all subfields of algebra are welcome, priority will be given to candidates with specific expertise or a strong interest in representation theory. This recruitment aims to develop a core structuring axis in this field and related areas. The appointment will normally be at the rank of assistant professor, with an expected start date in the summer of 2027.\n\nAbout Laval University \nThe Department of Mathematics and Statistics is part of the Faculty of Science and Engineering at Université Laval, one of Canada’s leading research universities. The Department offers a premier research and teaching environment, with specialized undergraduate and graduate programs in mathematics and statistics across all three cycles, as well as a significant contribution to mathematics education within engineering, education, science, and other university programs.\r\nUniversité Laval is located in Quebec City, the national capital of Quebec and a UNESCO World Heritage site. With a large academic community and a vibrant French-speaking environment, Université Laval offers a stimulating living, research, and teaching environment. \n\nResponsibilities \n The successful candidate will be expected to:\n• conduct and publish research in their area of expertise; \n• seek funding from major granting agencies;\r\n• recruit and supervise graduate students; \n• teach undergraduate and graduate mathematics courses in French, including large-enrollment service courses; \n• contribute to the management and promotion of the department's programs; \n• and, more broadly, participate in the development and smooth operation of the Department of Mathematics and Statistics, the Faculty of Science and Engineering, and Université Laval. \n\n Selection Criteria \n• Hold, or be near completion of, a PhD (or an equivalent degree) in mathematics, preferably in algebra. \n• Demonstrated ability or clear potential to deliver high-quality university teaching at both the undergraduate and graduate levels. \n• Demonstrated research ability and potential to develop a productive, independent, and original research program.\r\n• Potential to collaborate with existing members of the algebra and number theory team on topics such as combinatorics, Lie theory, and algebraic number theory.\n• Demonstrated ability or capacity to recruit and supervise graduate students in the department's mathematics programs. \n• Demonstrated potential or commitment to institutional and community service. \n• Ability to teach in French, or a commitment to become fluent enough to do so within one year, along with the capacity to integrate into the institution's Francophone environment within a reasonable timeframe. \n• Alignment of professional potential with the core competencies required for a faculty role: \n o Analytical skills, capacity for synthesis, and sound judgment;\r\no Creativity and innovation;\r\no Strong communication skills;\r\no Interpersonal skills and openness;\r\no Ability to work effectively in teams and with partners; \n o Autonomy and a strong sense of responsibility; \n o Strong sense of ethics and duty; \n o Ability to mentor and supervise individuals\r\n\r\nTerms of Employment Salary is commensurate with the collective agreement in effect. \n\nApplication Procedures \n Interested candidates must submit: \n• a cover letter;\r\n• a curriculum vitae; \n• three letters of reference (at least one of which should comment on teaching experience or potential); \n• a research proposal (maximum of four pages) detailing their research program for the next three years; \n• a teaching statement (maximum of two pages) detailing their teaching philosophy; \n• up to three articles (reprints or preprints). \n\n For electronic submissions, all files must be in PDF format. Non-Francophone candidates must also clearly indicate their level of French proficiency in their cover letter and, if applicable, comment on their ability to reach a level sufficient to teach in French within one year.\n\n Applications can be submitted by email to PosteMAT@mat.ulaval.ca, or by mail to: \n\nDepartment of Mathematics and Statistics \n1045, av. de la Médecine\r\nUniversité Laval \nQuébec (Québec)\r\nCanada\n G1V 0A6 \n\n The closing date for applications is November 1, 2026. \nFor further information, please contact the chair by email at PosteMAT@mat.ulaval.ca.",
-"fetched": "2026-12-07",
-"posted": "2026-06-23",
-"state": "Quebec",
-"subject": "Mathematics",
-"type": "Tenured/Tenure-track faculty"
-},
-"32234": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32235": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -4590,18 +4563,8 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33447": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33448": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33450": {
-"country": "United Kingdom",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -4948,11 +4911,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33530": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33531": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4980,11 +4938,6 @@
 },
 "33539": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33540": {
-"country": "United Kingdom",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -5533,11 +5486,6 @@
 "fetched": "2026-12-12",
 "skip": true
 },
-"33659": {
-"country": "United Kingdom",
-"fetched": "2026-12-12",
-"skip": true
-},
 "33660": {
 "country": "US",
 "fetched": "2026-12-12",
@@ -5916,6 +5864,11 @@
 "33744": {
 "country": "US",
 "fetched": "2026-12-23",
+"skip": true
+},
+"33745": {
+"country": "US",
+"fetched": "2026-12-24",
 "skip": true
 }
 }
