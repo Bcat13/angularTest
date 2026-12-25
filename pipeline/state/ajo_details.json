@@ -480,23 +480,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32245": {
-"apply_url": "https://academicjobsonline.org/ajo/jobs/32245/apply",
-"city": "Claremont",
-"country": "US",
-"deadline": "2026-10-31",
-"description": "Pomona College invites applications for a tenure‑track Assistant Professor of Environmental Analysis specializing in critical geography, broadly conceived, beginning July 1, 2027. We seek a scholar‑teacher committed to excellent undergraduate education whose research and teaching examine relationships among space, environment, power, and social inequality, including social‑scientific approaches to sustainability in urban and built environments. \r\nThe successful candidate will:\r\n• Teach EA010 (Introduction to Environmental Analysis) and contribute to the core curriculum through critical perspectives on space, environment, and society.\r\n• Teach additional undergraduate courses at the intermediate and advanced levels in critical geography and related areas, which may include human–environment relations, political ecology, or social dimensions of urban and regional geographies.\r\n• Teach and develop courses that integrate geospatial technologies and spatial analysis, such as ArcGIS, QGIS, and related tools, with attention to social, political, and environmental contexts.\r\n• Maintain an active, peer‑reviewed program of scholarship.\r\n• Mentor undergraduate research and supervise senior thesis projects.\r\n• Contribute, as appropriate, to interdisciplinary programs across Pomona College and the Claremont Colleges.\r\nQualifications\r\n• Ph.D. in Geography or a related field by the time of appointment. Applicants who are ABD and expect to complete all degree requirements by Dec. 2027 are encouraged to apply.\r\n• Expertise in GIS and spatial methodologies, with the ability to teach these tools in ways that foreground social, environmental, and ethical considerations.\r\n• Evidence of scholarly contributions consistent with tenure expectations.\r\n• Demonstrated commitment to diversity, equity, and inclusion in teaching, scholarship, and mentoring.\n\r\n\r\nPlease submit your application online at Academic Jobs Online #32245 and include: (a) cover letter, (b) curriculum vitae, (c) three 1-2 page statements – one describing teaching philosophy and experience, one describing research including future directions, and one describing a demonstrated ability to mentor a diverse student body (see Preparing your Equity and Inclusion Statement), and (d) summary of teaching evaluations. You must also provide three letters of recommendation: the application site will prompt you to enter your recommenders’ contact information. Candidates who proceed to the next round will be asked for a sample of scholarly work such as an article-length paper or its equivalent.\r\nReview of applications will begin on November 1, 2026, and will continue until the position is filled. Pomona College offers a robust compensation package. The salary range for this position is $100,000 - $120,000.\r\nPomona College, the founding member of the Claremont Colleges, is a highly selective liberal arts college attracting a diverse community of approximately 1700 students. It is part of the Claremont Consortium, which includes the five Claremont Colleges, the Claremont Graduate University, and the Keck Graduate Institute. For further information, please contact Marc Los Huertos, marc.loshuertos@pomona.edu, chair of the search committee.",
-"fetched": "2026-12-07",
-"posted": null,
-"state": "California",
-"subject": "Environmental Analysis / Critical Geography",
-"type": "Tenured/Tenure-track faculty"
-},
-"32248": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32250": {
 "country": "China",
 "fetched": "2026-12-07",
@@ -3052,11 +3035,6 @@
 "33080": {
 "country": "China",
 "fetched": "2026-12-07",
-"skip": true
-},
-"33081": {
-"country": "India",
-"fetched": "2026-12-11",
 "skip": true
 },
 "33082": {
@@ -5704,6 +5682,11 @@
 "33709": {
 "country": "US",
 "fetched": "2026-12-18",
+"skip": true
+},
+"33710": {
+"country": "Japan",
+"fetched": "2026-12-25",
 "skip": true
 },
 "33711": {
