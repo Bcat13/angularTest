@@ -4231,11 +4231,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33382": {
-"country": "The Republic of",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33383": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -5817,6 +5812,26 @@
 "33747": {
 "country": "US",
 "fetched": "2026-12-26",
+"skip": true
+},
+"33748": {
+"country": "Turkiye",
+"fetched": "2026-12-28",
+"skip": true
+},
+"33749": {
+"country": "Turkiye",
+"fetched": "2026-12-28",
+"skip": true
+},
+"33750": {
+"country": "US",
+"fetched": "2026-12-28",
+"skip": true
+},
+"33751": {
+"country": "US",
+"fetched": "2026-12-28",
 "skip": true
 }
 }

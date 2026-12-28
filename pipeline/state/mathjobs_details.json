@@ -1095,10 +1095,6 @@
 "subject": "Mathematics",
 "type": "Administration"
 },
-"28668": {
-"country": "Taiwan",
-"fetched": "2026-12-07"
-},
 "28669": {
 "apply_url": "https://www.mathjobs.org/jobs/Williams/28669/apply",
 "city": "Williamstown",
@@ -8729,5 +8725,17 @@
 "state": "Indiana",
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
+},
+"29773": {
+"apply_url": "https://rhodes.wd5.myworkdayjobs.com/en-US/Rhodes_Careers/job/Visiting-Assistant-Professor-of-Mathematics-and-Statistics_JR-883",
+"city": "Memphis",
+"country": "US",
+"deadline": null,
+"description": "The Mathematics & Statistics Department at Rhodes College invites applications for a two-year visiting assistant professor position in Mathematics to begin Fall of 2027. The successful candidate must demonstrate a firm commitment to teaching at a liberal arts college. Teaching responsibilities will include six courses a year at all levels of an undergraduate mathematics curriculum with a focus on teaching mathematics courses, especially in the calculus sequence. While research is not a required component of this position, research and other professional development will be supported with annual research/travel funds. Applicants should hold or expect to receive a Ph.D. in Mathematics or a related field by August 2027.\n\r\n\r\nRhodes is a nationally ranked residential college committed to the liberal arts and sciences. Our highest priorities are intellectual engagement, community excellence, service to others, and honor among ourselves. Our students live and learn on one of the country’s most beautiful campuses, located in the heart of Memphis, an economic, medical, and culturally diverse center, making Rhodes one of a handful of prominent liberal arts colleges in a major metropolitan area.\n\r\n\r\n \n\r\n\r\nRhodes College prides itself on providing a welcoming environment for employees of all backgrounds, viewpoints, and life experiences. We are an equal opportunity employer that does not discriminate on the basis of race, color, sex, sexual orientation, gender identity and expression, national origin, religion, age, disability, genetic information, or other protected characteristics.\n\r\n\r\nA complete application will include 1) a cover letter that addresses the strengths the candidate will bring as a teacher and scholar to a liberal arts college environment; 2) a curriculum vitae; 3) a separate statement that addresses how the candidate will foster an inclusive learning environment where students from a wide variety of perspectives, beliefs, and backgrounds learn how to engage in civil and respectful dialogue.\n\r\n\r\nAlso, you must include the following under Additional Documents: 4) statement of teaching philosophy; 5) evidence of teaching performance; 6) statement of research intent.\n\r\n\r\nReview of completed applications will begin January 10 and will continue until the position is filled. Letters of recommendation will only be solicited for short-listed applicants, at which time you will be prompted for the names and contact information for three (3) references. Background checks are required before candidates can be brought to campus for interviews.",
+"fetched": "2026-12-28",
+"posted": "2026-12-28",
+"state": "Tennessee",
+"subject": "Mathematics",
+"type": "Non tenure-track faculty"
 }
 }
