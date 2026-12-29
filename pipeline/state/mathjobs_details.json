@@ -103,10 +103,6 @@
 "country": "Israel",
 "fetched": "2026-12-07"
 },
-"27693": {
-"country": "China",
-"fetched": "2026-12-07"
-},
 "27726": {
 "country": "China",
 "fetched": "2026-12-07"
@@ -122,6 +118,11 @@
 "27798": {
 "country": "China",
 "fetched": "2026-12-07"
+},
+"27861": {
+"country": "Israel",
+"fetched": "2026-12-29",
+"skip": true
 },
 "27885": {
 "country": "China",
@@ -4880,11 +4881,6 @@
 "country": "Italy",
 "fetched": "2026-12-07"
 },
-"29253": {
-"country": "Spain",
-"fetched": "2026-12-07",
-"skip": true
-},
 "29254": {
 "country": "Luxembourg",
 "fetched": "2026-12-07"
@@ -5182,10 +5178,6 @@
 "fetched": "2026-12-07"
 },
 "29301": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"29302": {
 "country": "China",
 "fetched": "2026-12-07"
 },
@@ -8410,6 +8402,11 @@
 "29739": {
 "country": "Switzerland",
 "fetched": "2026-12-16",
+"skip": true
+},
+"29740": {
+"country": "Israel",
+"fetched": "2026-12-29",
 "skip": true
 },
 "29741": {
