@@ -19,11 +19,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"27468": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "27680": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -120,11 +115,6 @@
 "skip": true
 },
 "31394": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31466": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -477,16 +467,6 @@
 },
 "32254": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32265": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32269": {
-"country": "Taiwan",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -2801,11 +2781,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33035": {
-"country": "Turkiye",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33039": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3144,11 +3119,6 @@
 },
 "33116": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33117": {
-"country": "CA",
 "fetched": "2026-12-07",
 "skip": true
 },
