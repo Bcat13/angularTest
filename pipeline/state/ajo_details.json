@@ -14,11 +14,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"27103": {
-"country": "Switzerland",
-"fetched": "2026-12-07",
-"skip": true
-},
 "27680": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -31,11 +26,6 @@
 },
 "29381": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"29470": {
-"country": "China",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -79,11 +69,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"30121": {
-"country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
 "30391": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -96,11 +81,6 @@
 },
 "30879": {
 "country": "Hong Kong",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31056": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -119,32 +99,7 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"31467": {
-"country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31469": {
-"country": "Taiwan",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31470": {
-"country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
 "31475": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31482": {
-"country": "Netherlands (Kingdom of the)",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31483": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -209,11 +164,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"31783": {
-"country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
 "31789": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -235,31 +185,6 @@
 "state": "New York",
 "subject": "Nutrition; Public Health; Medicine; Bioinformatics / Clinical, Computer Science, Mathematics, statistics; Epidemiology (more...); Data Science",
 "type": "Postdoctoral"
-},
-"31823": {
-"country": "Turkiye",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31834": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31847": {
-"country": "Israel",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31848": {
-"country": "Israel",
-"fetched": "2026-12-07",
-"skip": true
-},
-"31896": {
-"country": "China",
-"fetched": "2026-12-07",
-"skip": true
 },
 "31914": {
 "apply_url": "https://academicjobsonline.org/ajo/jobs/31914/apply",
@@ -338,18 +263,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32066": {
-"apply_url": "https://academicjobsonline.org/ajo/jobs/32066/apply",
-"city": "Princeton",
-"country": "US",
-"deadline": "2026-11-15",
-"description": "The School of Natural Sciences at the Institute for Advanced Study in Princeton, New Jersey, will have several openings for members in theoretical physics and astrophysics for the academic year 2027-2028. The positions are at a postdoctoral or higher level in the areas of astrophysics, theoretical biology, mathematical physics, quantum field theory, particle phenomenology, string theory, and quantum gravity. Postdoctoral members are selected on their ability to conduct independent research, but they frequently collaborate with each other, with faculty members at the Institute or Princeton University, and with researchers at other institutions. \n\r\n\r\nPostdoctoral member appointments range from three to five years. Long-term members have five-year appointments with a stipend that is above post-doctoral level. In addition to exceptional qualifications for pursuing his or her individual research, the successful candidate for a long-term membership should be interested in mentoring, and possibly collaborating with, other post-doctoral members. Long-term members in astrophysics are designated Bahcall fellows.\nWe will also have openings for Visiting Professors. Applicants for these openings should hold a faculty or equivalent position and normally should be within ten years of receiving their Ph.D. Support will be provided to spend a period between one term and one year at the Institute while the faculty is on sabbatical or other leave from their home institution. Visiting Professors are expected to conduct their own research and to help make the research environment at the IAS stimulating to the other members of the School. \n\r\n\r\nA small number of senior scientists can usually be accommodated on Sabbatical leave. Appointments range from a few months to a full academic year. Stipend support varies with the length of the visit and the amount of support being provided by the visitor's home institution, or by an outside fellowship. \n\n\r\nMost members are housed on campus. IAS housing is subject to availability which is finalized in the spring.\n\r\n\r\n\r\nPhysics and Astrophysics applicants must apply through AcademicJobsOnline (click on this link for application). Required materials are: CV that includes a publication list, research statement, three separate PDF files of recent papers submitted to the arXiv or published in a journal, and three letters of recommendation. Research statements should be limited to three pages in length, include current and future research interests, and formatted with one-inch margins. All materials should be uploaded directly through the AJO website. Visiting Professor and Sabbatical applications do not require reference letters.\n\r\n\r\nPhysics and Astrophysics applications must be received by November 15.\n\r\n\r\nBiology applicants should not apply through AdacemicJobsOnline. All interested applicants to Biology should submit the following required materials: CV, publications list, research statement and three letters of recommendation to audrey@ias.edu . Visiting Professor and Sabbatical applications do not require reference letters. There is no deadline for biology applications.\n\r\nInquiries regarding the application process may be sent to michelle@ias.edu or Michelle Sage, School Administrative Officer, School of Natural Sciences, Institute for Advanced Study, 1 Einstein Drive, Princeton, New Jersey 08540.",
-"fetched": "2026-12-07",
-"posted": "2026-07-15",
-"state": "New Jersey",
-"subject": "Cosmology and Astroparticle Physics / Theoretical Physics; Astrophysics / Black holes, Astrophysics, Computational Astrophysics, Cosmology, Dark Matter, Gravitational Waves, particle astrophysics, Theoretical Astrophysics; Physics / Theoretical Physics, Theoretical Particle Physics, Astroparticle Physics, astrophysics, Astrophysics Theory, Hadron Physics, String Theory, Mathematical Physics, Cosmology, Gravity, Theoretical Astrophysics, Experimental Astrophysics, Astroparticle Physics, High Energy Physics, Particle Astrophysics, particle phenomenology and astroparticle physics, Particle Physics, Quantum Field Theory, Scattering amplitudes, String Theory, string-math, theoretical astroparticle physics, Theoretical Astrophysics, Theoretical high energy physics, quantum gravity; String Theory and Mathematical Physics; High Energy Physics / Theoretical Particle Physics, Higgs physics, LHC, Physics (more...); Astronomy / theoretical; Theoretical Physics / Astrophysics, String theory, Theoretical particle physics; Cosmology/Particle Astrophysics; High-Energy Theory / Astroparticle Physics, Cosmology, Particle Physics, Phenomenology, Quantum Field Theory, String Theory, Theoretical High-Energy, Theoretical Particle Physics",
-"type": "Other"
-},
 "32079": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -368,11 +281,6 @@
 "32135": {
 "country": "US",
 "fetched": "2026-12-07",
-"skip": true
-},
-"32142": {
-"country": "US",
-"fetched": "2026-12-29",
 "skip": true
 },
 "32143": {
@@ -400,11 +308,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32164": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32181": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -413,11 +316,6 @@
 "32187": {
 "country": "US",
 "fetched": "2026-12-11",
-"skip": true
-},
-"32191": {
-"country": "US",
-"fetched": "2026-12-07",
 "skip": true
 },
 "32198": {
@@ -451,11 +349,6 @@
 "skip": true
 },
 "32230": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32243": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -542,18 +435,8 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32306": {
-"country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32307": {
 "country": "CA",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32309": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -699,11 +582,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32375": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32384": {
 "country": "CA",
 "fetched": "2026-12-07",
@@ -779,11 +657,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32418": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32421": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -819,18 +692,8 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32452": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32453": {
 "country": "Switzerland",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32454": {
-"country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -920,16 +783,6 @@
 "skip": true
 },
 "32497": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32506": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32507": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -1273,22 +1126,7 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32616": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32617": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32618": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32619": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -1310,11 +1148,6 @@
 },
 "32627": {
 "country": "Taiwan",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32628": {
-"country": "China",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -1350,16 +1183,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32635": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32636": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32638": {
 "apply_url": "https://my.physics.illinois.edu/join/login.asp",
 "city": "Urbana",
@@ -1372,17 +1195,7 @@
 "subject": "Physics / Artificial Intelligence, Quantum Computation, Quantum Information, Complex Quantum Systems, Computational Materials Sciences, Computational physics, Condensed Matter, Condensed Matter Physics, Condensed Matter Physics; Condensed Matter Theory; Computational Physics; X-ray Spectroscopy; Electronic Structure; Ultrafast Dynamics, Condensed Matter Theory, condensed matter theory, theoretical physics, quantum photonic theory, AMO theory, Fundamental Quantum Science, Hard Condensed Matter Theory, Hybrid Quantum Systems, Lattice Field Theory, Lattice QCD, many-body quantum geometry; altermagnetism; cavity quantum science; quantum non-equilibrium processes; Casimir physics , Material Science, Materials Science, Materials Sciences, materials theory, materials theory;, materials-related physics, Mathematical Physics, non-equilibrium many-body, Non-equilibrium quantum physics, QCD, quant-ph, Quantum Computation, Quantum Computing, Quantum Condensed Matter Theory, Quantum Control, Quantum criticality and phase transitions, Quantum Devices and Sensing, Quantum Dynamics, Quantum error correction, Quantum Field Theory, Quantum Hall effect, Quantum Hydrodynamics, Quantum Information, Quantum Information Physics, Quantum Information Processing and Communication, Quantum Information Science, quantum information theory, quantum information theory and atomic experimental physics, quantum information/computation, Quantum Machine Learning, Quantum magnetism and spin liquids, Quantum magnetism, quantum phase transitions, Quantum many-body structure and their manipulation, Quantum Materials, Quantum matter and devices, Quantum Optics, Quantum Optics and Quantum Science, Quantum phase transitions, Quantum Physics, Quantum Scienc, Quantum Science, Quantum Science + Quantum Information Science + Quantum Optics + Theoretical Physics, Quantum Sensing, Quantum Sensors, Quantum Simulation, Quantum Technology, Quantum Transport, Quantum transport in low-dimensional systems, Quantum Transport in topological phases, scanning tunneling microscopy, Scattering amplitudes, single- and multicomponent quantum hydrodynamics, Soft Condensed Matter Physics, Soft Condensed Matter Theory, Statistical physics of classical and quantum systems, Theoretical condensed matter physics, Field theory, Quantum information theory, Theoretical Physics, Interdisciplinary applications, Superconducing Quantum Circuits, theoretical condensed matter physics, Theoretical condensed matter physics; high energy physics or mathematical physics; Condensed Matter Theory, Theoretical Quantum Condensed Matter; Condensed Matter Physics / cond-mat-th, Condensed matter physics, Condensed Matter Physics, Electronic Structure, Strongly Correlated Materials, Condensed Matter Theory, condensed matter theory; ultracold quantum gases, Quantum Condensed Matter Theory, Quantum Information, Theoretical Condensed Matter, Theoretical Condensed Matter Physics, Theoretical Condensed Matter Physics/ Quantum Condensed Matter Theory/ Superconductivity/ strongly correlated electrons/ Topology, Theory; Quantum Information Science / quantum computing, Theoretical Quantum Science",
 "type": "Postdoctoral"
 },
-"32643": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32645": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32646": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -1498,11 +1311,6 @@
 "skip": true
 },
 "32682": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32683": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -1659,11 +1467,6 @@
 "32734": {
 "country": "China",
 "fetched": "2026-12-07",
-"skip": true
-},
-"32736": {
-"country": "US",
-"fetched": "2026-12-21",
 "skip": true
 },
 "32737": {
@@ -1875,11 +1678,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32785": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32787": {
 "apply_url": "https://academicjobsonline.org/ajo/jobs/32787/apply",
 "city": "Pasadena",
@@ -1908,11 +1706,6 @@
 "skip": true
 },
 "32791": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32792": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -2022,11 +1815,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32822": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32823": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2073,11 +1861,6 @@
 "state": "California",
 "subject": "Computer Engineering; Mathematics, Statistics, and Computer Science; Mathematics; Statistics",
 "type": "Postdoctoral"
-},
-"32834": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
 },
 "32836": {
 "country": "US",
@@ -2208,16 +1991,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32874": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32875": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32876": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2293,11 +2066,6 @@
 "skip": true
 },
 "32893": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32894": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -2466,11 +2234,6 @@
 },
 "32952": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32953": {
-"country": "Switzerland",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -3266,16 +3029,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33146": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33147": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33148": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3377,11 +3130,6 @@
 "skip": true
 },
 "33178": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33179": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -3648,11 +3396,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33250": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33252": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3723,11 +3466,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33271": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33272": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3745,11 +3483,6 @@
 },
 "33275": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33277": {
-"country": "France",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -3790,11 +3523,6 @@
 },
 "33287": {
 "country": "China",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33288": {
-"country": "The Republic of",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -3850,11 +3578,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33302": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33303": {
 "country": "Hong Kong",
 "fetched": "2026-12-07",
@@ -3874,18 +3597,6 @@
 "country": "Germany",
 "fetched": "2026-12-07",
 "skip": true
-},
-"33307": {
-"apply_url": "https://academicjobsonline.org/ajo/jobs/33307/apply",
-"city": "Yorktown Heights",
-"country": "US",
-"deadline": "2026-12-31",
-"description": "Description\n\n The Algorithms and Applications group at IBM Research invites applications for its 2027–2028 Herman Goldstine Memorial Postdoctoral Fellowship for research in the theory of algorithms and algorithm design. The fellowship provides scientists of outstanding ability an opportunity to advance their scholarship as resident department members at one of the IBM Research laboratories. The main hub of the group’s activities in IBM Research is at the IBM Thomas J. Watson Research Center in Westchester County, less than an hour north of New York City.\n\r\n\r\nIBM Research provides an atmosphere in which fundamental research is combined with work on implementation and practical applications. Our researchers, academic visitors, and post-doctoral fellows pursue research on algorithms and applications, with a particular focus on quantum computing. Areas of particular interest include theory of quantum algorithms, mathematics that combine classical and quantum computing for advanced (deterministic and stochastic) optimization, matrix and tensor algebra and the intersection of these areas. Close interaction with permanent research scientists in the department is expected, but fellows are free to pursue their own research interests.\n\r\n\r\nCandidates must have received a Ph.D. degree after September 2025 or should expect to receive one before the fellowship commences in the second half of 2027 (usually in September). The fellowship has a period of one year and may be extended for another year by mutual agreement.\n\r\n\r\nFor full details and to apply, please visit: \r\nhttps://research.ibm.com/labs/yorktown-heights/goldstine/",
-"fetched": "2026-12-07",
-"posted": "2026-11-01",
-"state": "New York",
-"subject": "Mathematics; Operations Research / Integer Programming, Operations Research, Optimization; Computer Science / Theory of Computing, Quantum Algorithms, Optimization, Scientific Computing, Mathematics, Applied Math/Optimization, computer science theory",
-"type": "Postdoctoral"
 },
 "33308": {
 "country": "Japan",
@@ -3925,11 +3636,6 @@
 "skip": true
 },
 "33319": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33320": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -4004,22 +3710,12 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33338": {
-"country": "Switzerland",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33341": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
 },
 "33342": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33343": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -4130,11 +3826,6 @@
 "skip": true
 },
 "33370": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33371": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -4413,11 +4104,6 @@
 },
 "33435": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33436": {
-"country": "China",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -4704,11 +4390,6 @@
 "subject": "Quantum Information and Quantum Control / quantum information; general relativity, quantum field theory, quantum gravity and cosmology; interdisciplinary connections with machine learning and its foundations",
 "type": "Tenured/Tenure-track faculty"
 },
-"33498": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33499": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -4805,11 +4486,6 @@
 "skip": true
 },
 "33529": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33531": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -5499,6 +5175,11 @@
 "fetched": "2026-12-16",
 "skip": true
 },
+"33688": {
+"country": "US",
+"fetched": "2027-01-01",
+"skip": true
+},
 "33689": {
 "country": "US",
 "fetched": "2026-12-16",
@@ -5741,11 +5422,6 @@
 },
 "33741": {
 "country": "Israel",
-"fetched": "2026-12-23",
-"skip": true
-},
-"33742": {
-"country": "US",
 "fetched": "2026-12-23",
 "skip": true
 },

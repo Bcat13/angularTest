@@ -1,8 +1,4 @@
 {
-"19866": {
-"country": "China",
-"fetched": "2026-12-07"
-},
 "20086": {
 "country": "China",
 "fetched": "2026-12-07"
@@ -44,10 +40,6 @@
 "fetched": "2026-12-07"
 },
 "26546": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"26708": {
 "country": "China",
 "fetched": "2026-12-07"
 },
@@ -119,40 +111,11 @@
 "country": "China",
 "fetched": "2026-12-07"
 },
-"27861": {
-"country": "Israel",
-"fetched": "2026-12-29",
-"skip": true
-},
 "27885": {
 "country": "China",
 "fetched": "2026-12-07"
 },
 "27886": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"27910": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"27931": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"27934": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"27935": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"27936": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"27937": {
 "country": "China",
 "fetched": "2026-12-07"
 },
@@ -211,36 +174,6 @@
 "state": "Pennsylvania",
 "subject": "",
 "type": "Postdoctoral"
-},
-"28013": {
-"country": "China",
-"fetched": "2026-12-10",
-"skip": true
-},
-"28014": {
-"country": "China",
-"fetched": "2026-12-10",
-"skip": true
-},
-"28015": {
-"country": "China",
-"fetched": "2026-12-10",
-"skip": true
-},
-"28016": {
-"country": "China",
-"fetched": "2026-12-10",
-"skip": true
-},
-"28017": {
-"country": "China",
-"fetched": "2026-12-10",
-"skip": true
-},
-"28018": {
-"country": "China",
-"fetched": "2026-12-10",
-"skip": true
 },
 "28019": {
 "country": "Hong Kong",
@@ -313,10 +246,6 @@
 "state": "California",
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
-},
-"28106": {
-"country": "India",
-"fetched": "2026-12-07"
 },
 "28116": {
 "country": "China",
@@ -404,18 +333,6 @@
 "country": "China",
 "fetched": "2026-12-07"
 },
-"28284": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"28285": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"28291": {
-"country": "The Republic of",
-"fetched": "2026-12-07"
-},
 "28300": {
 "country": "China",
 "fetched": "2026-12-07"
@@ -482,18 +399,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"28373": {
-"apply_url": "https://grnh.se/g7cgfb5k1us",
-"city": "New York",
-"country": "US",
-"deadline": null,
-"description": "Experience Required: Entry-level (PhD Program) or Experienced (Postdoc, Faculty, Scientific Lab, Finance Industry)\n\r\n\r\nEducation: PhD in Math, Science, Engineering and other relevant disciplines\n\r\n\r\nThe PDT team - a quantitative investment manager - is hiring new or recent PhD graduates and experienced researchers (postdoctoral fellows, faculty, scientific lab, finance industry) to create and improve proprietary trading models and strategies while working closely with a deep bench of senior researchers.\r\n \r\nWe have a successful record of hiring, challenging, and retaining talented researchers from diverse academic backgrounds. Individuals interested in conducting innovative research with real-world impact seem to enjoy and excel at the types of problems we like to solve.\r\n \r\nPDT Researchers work in small, nimble teams where merit and contribution, not seniority, drive the discussion. We strive to foster an intellectually challenging environment that encourages collaboration and innovative ideas.  \r\n \r\nIn our research-driven approach to the financial markets, our Chief Scientist oversees the group-wide research agenda, ensuring team members work on the most critical and interesting problems, with a focus on research rigor and standards.\r\n \r\nWhy join us?  PDT Partners has a stellar 30+ year track record and a reputation for excellence.  Our goal is to be the best quantitative investment manager in the world—measured by the quality of our products, not their size.  PDT’s very high employee-retention rate speaks for itself.  Our people are intellectually extraordinary and our community is close-knit, down-to-earth, and diverse.\r\n \r\nResponsibilities:\r\nWork closely with senior researchers on a variety of trading strategies and research projects, with the opportunity to conduct independent research and originate research topics over time\r\nContribute to the long-term success of our research-driven algorithmic trading business\r\n \r\nBelow is a list of skills and experiences we think are relevant. Even if you don’t think you’re a perfect match, we still encourage you to apply because we are committed to developing our people.\n\r\n\r\nSolid mathematical and analytical ability; exceptional problem-solving and modeling ability\r\nResearch intuition\r\nExperience in programming (Python, R, Matlab, C++)\r\nExcellent communication and collaborative white board skills\r\nMeticulous and detail-oriented, and innately driven to understand issues deeply\r\nExperience with/interested in working with large data sets\r\nSelf-motivated and highly-productive, with a strong sense of ownership and urgency\r\nAble to work collaboratively and productively with others\r\nEnjoy solving complex, difficult, real-world problems\r\nEntrepreneurial and creative  \r\nFinance knowledge is not required or expected\r\n \n\r\n\r\nThe salary range for this role is between $190,000 and $200,000. This range is not inclusive of any potential bonus amounts.  Factors that may impact the agreed upon salary within the range for a particular candidate include years of experience, level of education obtained, skill set, and other external factors.\n\r\n\r\nPRIVACY STATEMENT: For information on ways PDT may collect, use, and process your personal information, please see PDT’s privacy notices.",
-"fetched": "2026-12-07",
-"posted": "2026-04-27",
-"state": "New York",
-"subject": "",
-"type": "Other"
-},
 "28377": {
 "country": "Sweden",
 "fetched": "2026-12-07"
@@ -518,22 +423,6 @@
 "state": "Idaho",
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
-},
-"28399": {
-"apply_url": "https://timaeus.co/blog/updates/2026/04/09-hiring",
-"city": "Berkeley",
-"country": "US",
-"deadline": "2026-12-31",
-"description": "TLDR: Timaeus is hiring a Research Scientist (Theorist) to extend the mathematical foundations of singular learning theory (SLT) and its applications to AI alignment. In-depth familiarity with SLT is not required.\n\r\n\nWe're looking for mathematical maturity (PhD or equivalent) with backgrounds like algebraic geometry, Bayesian statistics, statistical physics, information theory, or learning theory. You'd join our theory team working on directions like extensions of SLT to reinforcement learning, connections with Solomonoff induction, and the mathematical underpinnings of our spectroscopy and patterning research programs. Compensation $80k–$200k depending on location and seniority; remote-first with hubs in Berkeley, Melbourne, and London. Details on this and other open roles below.\n1About Us\tTimaeus’ mission is to empower humanity by making breakthrough scientific progress on alignment. Our research focuses on applications of singular learning theory (SLT) to interpretability and alignment.\nOur two primary research programs are:\nSpectroscopy: Spectroscopy is an interpretability methodology that uses susceptibility-based methods to discover and characterize internal structure in neural networks, grounded in weight space (in the tradition of statistical physics and Bayesian statistics) rather than in activations (like sparse autoencoders and probing techniques). See Gordon et al. (2026).\nPatterning: Patterning is a methodology for steering what structures neural networks develop by inverting the spectroscopy signal to reweight training data. See Wang & Murfet (2026).\n\nIn addition to this, we conduct basic research on foundations in deep learning theory: on extensions of singular learning theory to reinforcement learning, on connections with Solomonoff induction and related areas, on improving and scaling the MCMC methods that underpin spectroscopy and patterning, and on further developing the connections between data structure, loss landscape geometry, susceptibilities, and generalization.\nWe also conduct research on direct applications of our work to immediate problems in AI safety, such as elicitation and steering reward model biases.\nWe’re a team of ~20, distributed across three main hubs (Berkeley, Melbourne, and London) and beyond, with funding from Coefficient Giving, the UK AISI, and others.\nWe are also launching a Research Fellows Program for tenured faculty and senior researchers who want to contribute to our research while maintaining their existing (academic) positions.\n2Position DetailsPositions: Research Scientist, Research Engineer, Research Lead (expressions of interest).\nLocation: Remote-first with hubs in Berkeley, Melbourne, and London, with visa support for London, and in certain cases for Berkeley.\nType: Either employment or contractor arrangements, depending on candidate preference and location.\nStart Date: June 2026 or sooner.\nCompensation: ??80k–??80k–200k depending on location and seniority, with the upper end reflecting a 25% colocation bonus for our hubs (Berkeley, Melbourne, or London). Contractor rates include an additional 30% premium in lieu of benefits.\nReports to: Research Engineers report to Stan van Wingerden, Director of Engineering. Research Scientists report to Daniel Murfet, Director of Research, or to a given project’s research lead.\nDeadline: We review applications on a rolling basis and encourage early submission. The first review round closes on 3 May 2026 at 11:59 PM GMT.\n3Open RolesWe’re hiring for Research Scientist and Research Engineer positions. We may also consider exceptional Research Lead candidates.\nWe expect some familiarity with Timaeus’ research and research agenda for all open roles, but in-depth familiarity with singular learning theory (SLT) is not required.\n3.1Research ScientistWe’re looking for RS hires with distinct profiles (though ultimately we expect that many of our best candidates will not fit neatly into one profile):\n1. Experimentalist\nYou’d work on scaling susceptibility-based interpretability to frontier models and/or on elicitation and in-context learning. This role sits at the boundary of research and engineering: you need enough theoretical understanding to follow the research direction, but your main contribution is iterating fast on experiments.\nStrong ML implementation skills (PyTorch, distributed training)\nExperience with alignment, evaluations, or mechanistic interpretability is a plus\nComfortable scaling experiments from toy models to 10B+ parameters\nCan translate a research lead’s high-level direction into concrete experimental plans\n2. Theorist (SLT / Mathematical Foundations)\nYou’d work alongside our theory team on extending the mathematical foundations of SLT and its application to alignment. We are primarily looking for mathematical maturity:\nGraduate degree (PhD preferred) in mathematics, mathematical physics, or theoretical CS\nExamples of backgrounds of some of our existing people: algebraic geometry, Bayesian statistics, information theory, statistical physics, optimization theory, learning theory\nComfortable proving theorems and writing rigorous mathematics\nCan connect formal results to empirical predictions\nProgramming experience is a plus, especially if you have experience with autoformalization tools and languages like Lean\n3. Computational Statistician (Sampling)\nYou’d work on improving and scaling the MCMC methods (primarily SGLD variants) that underpin both spectroscopy and patterning. This is the computational backbone of everything we do.\nDeep expertise in MCMC methods, particularly in high-dimensional settings\nExperience with stochastic gradient MCMC (SGLD, pSGLD, SGHMC, etc.)\nStrong computational statistics background\nAbility to diagnose convergence, design efficient samplers, and scale to large models\nComfortable running experiments in PyTorch, from toy models to large language models\nShared RS responsibilities:\nMeet weekly with the research team and maintain detailed research logs\nWrite up and visualize results; contribute to papers and presentations\n(Depending on seniority) Lead research projects and mentor junior team members\nShared RS requirements:\nGraduate degree or equivalent experience in a relevant field (Mathematics, Physics, ML, CS, etc.)\nStrong mathematical background\nDeep understanding of machine learning fundamentals\nExcellent analytical, problem-solving, and technical writing skills\nGenuine motivation for AI alignment\nStrong independent research judgment\n3.2Research EngineerYou’d build, maintain, and scale the infrastructure that our research runs on. We expect engineering to become increasingly important as we automate more of the research process.\nResponsibilities:\nBuild and maintain research infrastructure and experiment pipelines\nScale experiments to models up to O(100B) parameters\nCollaborate with researchers to translate theoretical insights into empirical tools\nContribute to and maintain shared codebases and repositories\nSupport, design, and build research automation tooling\nRequirements:\nBachelor’s degree or equivalent in a relevant field (CS, Physics, Math, ML)\nStrong software engineering background\nExperience with ML frameworks (PyTorch required; distributed computing experience is a plus)\nTrack record of building research infrastructure or production ML systems\nAbility to balance engineering rigor with the pace of a fast-moving research org\nNice to have:\nExperience with CUDA kernel development or GPU optimization\nFamiliarity with LLM training pipelines\nExperience supervising or collaborating with AI coding assistants\n3.3Research Lead (Expressions of Interest)We’re not running a dedicated RL search, but we’re open to hearing from senior researchers who could direct research programs, mentor researchers, and interface with the broader alignment community.\nWe’d especially value candidates who:\nHave strong writing skills and a strong publication record in a relevant area (machine learning theory, statistical physics, Bayesian statistics, interpretability)\nHave experience supervising graduate students or managing a research team\nCan identify high-leverage research directions and translate them into concrete projects\nHave a track record of mentoring junior researchers into independent contributors\nIf this describes you, apply and indicate your interest in the application form.\nAlternatively, you may be a good fit for our Timaeus Research Fellows Program.\n3.4On Research AutomationWe expect that AI will increasingly automate large parts of the research process in the coming months and years. At Timaeus, AI research assistants already play a central role in our workflow — from generating theoretical calculations to running experiments and writing code. The primary bottleneck is no longer execution but verification and supervision: ensuring that AI-generated work is correct, identifying where models are likely to make errors, and directing their efforts productively.\nAs a result, we are placing a premium on the ability to supervise and direct AI research assistants effectively. In practice, this looks a lot like supervising graduate students: quickly assessing the quality and correctness of work you didn’t produce yourself, identifying high-risk areas that need careful review, and structuring tasks so that the work is verifiable. Candidates with graduate student supervision experience, research management experience, or demonstrated skill in working with AI assistants will stand out.\n4What We OfferCompensation: ??80k–??80k–200k depending on location and seniority, with the upper end reflecting a 25% colocation bonus for our hubs (Berkeley, Melbourne, or London). Contractor rates include an additional 30% premium in lieu of benefits.\nFlexible employment: Either employment or contractor arrangements, depending on candidate preference and location.\nDistributed org with flexible hours: We’re a distributed team across time zones with dedicated hubs in Berkeley, Melbourne, and London.\nMinimal meetings: 2–3 hours of scheduled meetings per week, with optional co-working sessions.\nConferences and travel: Attendance at relevant conferences (NeurIPS, ICML, ICLR, etc.) covered by Timaeus.\nTeam retreats: In-person staff retreats twice a year.\nFor employees, we offer:\nVisa sponsorship: Timaeus has offices in Berkeley, London, and Melbourne, and can sponsor visas to London and in some cases to Berkeley.\nGenerous holiday allowance: Enjoy 5 weeks of vacation per year, in addition to public holidays.\nHealth and well-being support: We provide a comprehensive healthcare plan if you’re based in the US, or a cash equivalent to support your health needs if located elsewhere. We also offer unlimited sick leave to prioritize your well-being.\nFor contractors, we offer a 30% bonus to offset benefits.\n5How to ApplyWe previously had a deadline of 3 May 2026, which has now passed. We have moved to a continuous hiring process — applications are reviewed on a rolling basis with no fixed cutoff. If you want to be considered in our current round, we encourage you to apply as soon as possible.\nYour application should include:\nCV or resume\nA description of a project that demonstrates why you’d be a good fit (indicate which role and profile you’re applying for)\nA short motivation statement\nLinks to publications, code samples, or other relevant work\n(Optional) Any prior engagement with SLT or Timaeus’ research\nWe use a multi-stage process: application review → screening call → coding assessment (optional, but encouraged) → work test (compensated) → interview → references → offer. We aim to move quickly, with first offers going out by late May.\nWe also welcome applications from strong candidates in previous hiring rounds (including for programs like MATS) who may be fast-tracked through parts of the pipeline.",
-"fetched": "2026-12-07",
-"posted": "2026-05-05",
-"state": "California",
-"subject": "",
-"type": "BEGIN"
-},
-"28424": {
-"country": "China",
-"fetched": "2026-12-07"
 },
 "28433": {
 "country": "Uzbekistan",
@@ -594,18 +483,6 @@
 },
 "28485": {
 "country": "Australia",
-"fetched": "2026-12-07"
-},
-"28487": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"28488": {
-"country": "China",
-"fetched": "2026-12-07"
-},
-"28490": {
-"country": "Hong Kong",
 "fetched": "2026-12-07"
 },
 "28492": {
@@ -832,10 +709,6 @@
 "country": "Mexico",
 "fetched": "2026-12-07"
 },
-"28602": {
-"country": "Hong Kong",
-"fetched": "2026-12-07"
-},
 "28606": {
 "apply_url": "https://jobs.calpoly.edu/sl/en-us/job/559904/tenure-track-position-statisticsdata-science",
 "city": "San Luis Obispo",
@@ -1051,18 +924,6 @@
 "state": "New York",
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
-},
-"28672": {
-"apply_url": "https://www.mathjobs.org/jobs/BrownMath/28672/apply",
-"city": "Providence",
-"country": "US",
-"deadline": "2026-11-09",
-"description": "One or more three-year non-tenured nonrenewable appointments, beginning July 1, 2027. The teaching load is one course one semester, and two courses the other semester and consists of courses of more than routine interest. Candidates are required to have completed all degree requirements for a PhD or equivalent by the position start date and may have at most three years of prior academic and/or postdoctoral research experience by the start of their appointment. Applicants should address how they would contribute to the research and/or teaching missions of our diverse and inclusive living-learning community, either by including a paragraph in their cover letter or in a separate statement. Field of research should be consonant with the current research interests of the department.\n\r\n\r\nFor this position, Brown offers only the J-1 visa classification to scholars who need immigration\r\nsponsorship in order to enter the U.S. and commence lawful employment under the terms of their\r\nappointment.\n\r\n\r\nFor full consideration, applicants must submit a curriculum vitae, an AMS Standard\r\nCover Sheet, at least three letters of recommendation primarily focused on research,\r\nand one letter addressing teaching by November 9, 2026. Applicants are required to enter the name of a Brown faculty member with similar research interests in the field provided on the application.\n\r\n\r\nPlease submit all application materials online at https://www.mathjobs.org.\n\r\n\r\nBrown University provides equal opportunity and prohibits discrimination, harassment and retaliation based upon a person’s race, color, religion, sex, age, national or ethnic origin, disability, veteran status, sexual orientation, gender identity, gender expression, or any other characteristic protected under applicable law, in the administration of its policies, programs, and activities. The University recognizes and rewards individuals on the basis of qualifications and performance. The University maintains certain affirmative action programs in compliance with applicable law.",
-"fetched": "2026-12-07",
-"posted": null,
-"state": "Rhode Island",
-"subject": "Mathematics",
-"type": "Non tenure-track faculty"
 },
 "28673": {
 "apply_url": "https://onu.wd501.myworkdayjobs.com/en-US/ONU/job/Visiting-Assistant-Professor-Instructor-of-Statistics_JR100131",
@@ -1687,18 +1548,6 @@
 "country": "Japan",
 "fetched": "2026-12-07"
 },
-"28772": {
-"apply_url": "https://Careers.Marist.edu/cw/en-us/job/494039?lApplicationSubSourceID=",
-"city": "Poughkeepsie",
-"country": "US",
-"deadline": null,
-"description": "Position Title:\n\r\n\r\nAssistant/Associate Professor, Mathematics\n\r\n\r\nDepartment/School:\n\r\n\r\nSchool of Computer Science & Math\n\r\n\r\nSalary/Pay Rate:\n\r\n\r\n$80,000 - $85,000\n\r\n\r\nJob Summary:\n\r\n\r\nThe Department of Mathematics in the School of Computer Science and Mathematics at Marist University invites applications for a tenure-track position in Statistics or Statistics Education at the Assistant or Associate Professor rank to begin in the Fall of 2027.\n\r\n\r\nMinimum Qualifications:\n\r\n\r\nCandidates must have a doctoral degree in Mathematics, Mathematics Education, Statistics, Statistics Education, or a closely related field. We will consider ABDs in an appropriate field who will complete their dissertation within one year of hire.\n\r\n\r\nEvidence of excellence in teaching and scholarly work is required.\n\r\n\r\nExcellent written and oral communication skills are required.   \n\r\n\r\nEssential Functions:\n\r\n\r\nApplicants should have the ability to teach in multiple areas of mathematics with a significant disciplinary expertise in statistics and the teaching of statistics.\n\r\n\r\nThe successful candidate will be responsible for managing the introductory statistics program. (Over 1000 students take introductory statistics in more than 35 sections every year.)\n\r\n\r\nRequired duties besides teaching and research include engagement in university and professional services such as advising/mentoring students, and serving on department, school, or university committees.\n\r\n\r\nPreferred Qualifications:\n\r\n\r\nWe seek candidates with significant disciplinary expertise in statistics and pedagogical knowledge of best practices in statistics education.  In addition to research in Statistics, candidates with interdisciplinary research programs in applied areas of Machine Learning and Data Sciences are encouraged to apply. Candidates with a robust track record of publications and/or the potential to develop a strong research agenda will receive preference.\n\r\n\r\nRequired Application Documents:\n\r\n\r\nInterested applicants should submit a cover letter, curriculum vitae, a statement of teaching philosophy, a statement of research interests and contact information for three references that includes phone number and email address. Letters of recommendation may be requested from finalists.\n\r\n\r\nThe review of applications will begin on September 28, 2026 and will continue until the position is filled.\n\r\n\r\nBenefits:\n\r\n\r\nThe position includes a comprehensive benefit package*. Benefits for this position include but are not limited to the following:\n\r\n\r\nUnlimited paid sick time.\r\n14+ paid holidays per year.\r\nMedical, Dental & Vision insurance programs at a 15% employee / 85% employer contribution rate. Flexible Spending Accounts (FSA) and Dependent Care (FSD).\r\nLife insurance.\r\nGenerous short-term and long-term disability programs and workers compensation.\r\n403(b) defined contribution plan:\r\nFirst 6 years University contributes 7.5%, Employee contributes a mandatory 4%.\r\nUniversity contribution increases to 10.5% in year 7, and 12% after 15 years.\r\nEmployee contribution decreases to 1% in year 7. Remains 1% thereafter.\r\nTypical eligibility requirements: 1 year of service and 1,000 hours with Marist University.\r\n403(b) Tax Deferred Annuity – Roth option available. Voluntary, up to IRS maximum contribution.\r\nTuition Benefits:\r\nUp to 16 undergraduate credits per semester. Up to 18 graduate credit per academic calendar. Eligibility extends to employee, spouse, and dependent children under age 26.\r\nUniversity pays 100% tuition only.\r\nEligible dependents may be Reimbursed up to $2,000 per semester towards tuition at another accredited institution.\r\n*Eligibility requirements including waiting periods and/or employee probationary periods may apply at the discretion of the University.\n\r\n\r\nAbout the Department/School:\n\r\n\r\nThe School of Computer Science and Mathematics prepares students for a technology-driven future that is rooted in a liberal arts foundation. The Department of Mathematics exists to support the study and advancement of mathematics. Combining the traditional focus of a liberal arts mathematics education with modern technology, we aim to create an environment that fosters quantitative reasoning and deductive thinking, while promoting mathematical understanding.\n\r\n\r\nMarist offers a traditional B.A. in Mathematics, a B.A. in Mathematics Education, and a B.S. in Applied Mathematics with concentrations in actuarial science, biology, chemistry, and computer science. In addition, we offer an interdisciplinary B.S. in Data Science and Analytics with the Department of Computing Technology.\n\r\n\r\nThe Department of Mathematics and the School of Computer Science and Mathematics are committed to advancing an inclusive climate. \n\r\n\r\nAbout Marist University:\n\r\n\r\nFounded in 1929, Marist is a comprehensive, independent four-year institution whose signature educational approach blends the liberal arts with pre-professional studies and emphasizes experiential learning to enrich classroom instruction. With campuses in Poughkeepsie, N.Y., and Florence, Italy, plus over 70 programs offering a variety of international study, Marist is a portal to the world and is devoted to nurturing a welcoming, inclusive community. Through six schools offering almost 50 majors, Marist cultivates the intellectual growth and well-being of its more than 6,000 undergraduate and graduate students and encourages them to color outside traditional academic lines as they pursue coursework and personal experiences that provide valuable occupational expertise and reflect their individual passions. Marist has been acclaimed a top institution in the nation by U.S. News & World Report, the Wall Street Journal/College Pulse, Princeton Review, and others. To learn more, please visit https://www.marist.edu/about��\n\r\n\r\nType of Position:\n\r\n\r\nFull-time\n\r\n\r\nClassification:\n\r\n\r\nFaculty (Full-Time)\n\r\n\r\nMonths per Year:\n\r\n\r\n9\n\r\n\r\nWork Schedule:\n\r\n\r\nTime as required for teaching.\n\r\n\r\nLocation:\n\r\n\r\nMarist University Main Campus\n\r\n\r\nNumber of Position Openings:\n\r\n\r\n1\n\r\n\r\nEqual Employment Statement:\n\r\n\r\nMarist University is committed to creating an inclusive workforce on our campus by ensuring that barriers to equal employment opportunity and upward mobility do not exist here. To this end, the University will strive to achieve the full and fair participation of all members of the Marist community.\n\r\n\r\nEqual opportunity means employment, development, and promotion of individuals without consideration of race, color, disability, religion, age, sex, marital status, national origin, sexual orientation, or veteran status unless there is a bona fide occupational requirement which excludes persons in one of these protected groups. The University will review its employment policies and procedures to ensure that barriers which may unnecessarily exclude protected groups are identified and eliminated. The University will also explore alternative approaches if any policy or practice is found to have a negative impact on protected groups.\n\r\n\r\nMarist's policy of non-discrimination includes not only employment practices but also extends to all services and programs provided by the University. It shall be considered a violation of University policy for any member of the community to discriminate against any individual or group with respect to employment or attendance at Marist University on the basis of race, color, disability, religion, age, sex, marital status, national origin, sexual orientation, veteran status, or any other condition established by law.",
-"fetched": "2026-12-07",
-"posted": "2026-08-25",
-"state": "New York",
-"subject": "",
-"type": "Tenured/Tenure-track faculty"
-},
 "28774": {
 "country": "China",
 "fetched": "2026-12-07"
@@ -1810,10 +1659,6 @@
 "state": "Illinois",
 "subject": "",
 "type": "Fellowship or award"
-},
-"28793": {
-"country": "The Republic of",
-"fetched": "2026-12-07"
 },
 "28796": {
 "apply_url": "https://app.smartsheet.com/b/form/528de12776f1497181dc536e829de004",
@@ -2207,30 +2052,6 @@
 "subject": "Mathematics",
 "type": "Tenured/Tenure-track faculty"
 },
-"28846": {
-"apply_url": "https://www.mathjobs.org/jobs/uWaterloo/28846/apply",
-"city": "Waterloo",
-"country": "CA",
-"deadline": "2026-12-04",
-"description": "The Department of Combinatorics and Optimization (https://math.uwaterloo.ca/co) in the Faculty of Mathematics at the University of Waterloo invites applications for one tenure-track faculty position at the rank of Assistant Professor. Appointments at the level of Associate or Full Professor with tenure will be considered in special cases that substantially enhance the reputation of the department. The focus area of this search is cryptography; however, stellar candidates in any of the department's research areas of algebraic combinatorics, continuous optimization, cryptography, discrete optimization, graph theory, and quantum computing are welcome to apply.\r\nA Ph.D. degree and evidence of excellence in research and teaching are required. Successful applicants are expected to maintain an active program of research, to attract and supervise graduate students, and to participate in undergraduate and graduate teaching. The salary range for the position is $105,000 to $155,000. Negotiations beyond this salary range will be considered for exceptionally qualified candidates. The anticipated start date is July 1, 2027. Interested individuals should apply using the MathJobs site (https://www.mathjobs.org/jobs/list/28846). Applications should include a curriculum vitae, research and teaching statements, and up to three reprints/preprints. In addition, at least three reference letters should be submitted.\r\nThe deadline for applications is December 4, 2026. Applications received by December 4 will be given full consideration. However, applications will continue to be reviewed until the position is filled.\r\nThe University of Waterloo acknowledges that much of our work takes place on the traditional territory of the Neutral, Anishinaabeg and Haudenosaunee peoples. Our main campus is situated on the Haldimand Tract, the land granted to the Six Nations that includes six miles on each side of the Grand River. Our active work toward reconciliation takes place across our campuses through research, learning, teaching, and community building, and is centralized within our Indigenous Initiatives Office (https://uwaterloo.ca/human-rights-equity-inclusion/indigenousinitiatives).\r\nThe University values the diverse and intersectional identities of its students, faculty, and staff. The University regards equity and diversity as an integral part of academic excellence and is committed to accessibility for all employees. The University of Waterloo seeks applicants who embrace our values of equity, anti-racism and inclusion. As such, we encourage applications from candidates who have been historically disadvantaged and marginalized, including applicants who identify as Indigenous peoples (e.g., First Nations, Métis, Inuit/Inuk), Black, racialized, people with disabilities, women and/or 2SLGBTQ+.\r\nThe University of Waterloo is committed to accessibility for persons with disabilities. If you have any application, interview or workplace accommodation requests, please contact combopt@uwaterloo.ca or David Jao, (djao@uwaterloo.ca) Chair, Department of Combinatorics and Optimization, University of Waterloo, Waterloo, Ontario, Canada N2L 3G1.\r\nIf you have any questions regarding the position, the application process, assessment process, or eligibility, please contact combopt@uwaterloo.ca or David Jao, Chair, Department of Combinatorics and Optimization, University of Waterloo, Waterloo, Ontario, Canada N2L 3G1.\r\nAll qualified candidates are encouraged to apply; however, Canadians and permanent residents will be given priority.\r\nThree reasons to apply: https://uwaterloo.ca/faculty-association/why-waterloo.",
-"fetched": "2026-12-07",
-"posted": "2026-09-04",
-"state": "Ontario",
-"subject": "",
-"type": "Tenured/Tenure-track faculty"
-},
-"28847": {
-"apply_url": "https://www.ohiouniversityjobs.com/postings/55481",
-"city": "Athens",
-"country": "US",
-"deadline": "2026-12-01",
-"description": "The Department of Mathematics at Ohio University seeks applicants for the endowed David N. Keck Chair in Applied Analysis, at the rank of (full) Professor with tenure, to increase the national prominence of the college and university in this academic area. The Chair will\r\n• Guide the newly established David N. Keck Center for Applied Mathematics,\r\n• Conduct scholarly research,\r\n• Share knowledge with our university communities,\r\n• Mentor students at all levels, including directing doctoral dissertations and supervising postdoctoral researchers,\r\n• Teach undergraduate and graduate courses, and\r\n• Participate in the general activities of the department.\n\r\n\r\nThe Chair filling this position should be well placed at the intersection of applied mathematics and analysis, especially in the development and application of differential and integral equations, dynamical systems, probability theory and stochastic processes, numerical analysis and other areas rooted in the general area of analysis. The endowment will provide core benefits to the Chair of:\r\n• A salary enhancement,\r\n• A reduction in scheduled teaching, and\r\n• Funds for travel, registrations, software, materials, visitors, publication charges, hourly undergraduate research assistants, etc.\n\r\n\r\nThe David N. Keck Center for Applied Mathematics was established to advance research, teaching, and innovation in the field of applied mathematics by supporting faculty excellence, student development, and scholarly collaboration. In addition to the endowed Chair, the Center is expected to have sufficient funds to support\r\n• David N. Keck Postdoctoral Visiting Professors,\r\n• Research activities of member faculty,\r\n• Student research assistants, and\r\n• Other discretionary activities.\n\r\n\r\nThe department has a broad mission, from teaching general education classes through mentoring doctoral students and conducting research. For information about our programs and faculty, see Mathematics Department | Ohio University\n\r\n\r\nOhio University is a Carnegie Foundation R1 (doctoral universities – very high research activity) institution. It has a rich history, diverse campuses, international communities, and beautiful Appalachian settings. The city of Athens provides a classic and vibrant residential learning environment for over 20,000 students and is a family-friendly and culturally-rich community. The charm of tree-lined brick walkways on the University’s College Green makes you feel as if you are at a small college rather than a large university. Recently, Athens was rated the Best College Small Town by the readers of USA Today.\n\r\n\r\nMinimum Qualifications:\r\nRequired at the time of application:\n\r\n\r\nPh.D. in the Mathematical Sciences or closely related fields.\r\nAchieved rank of Associate Professor with tenure at an academic institution or an equivalent government, industry, or academic position.\r\nAn ongoing research program in Applied Analysis.\n\r\n\r\nPreferred Qualifications:\r\nAchieved rank of (full) Professor with tenure at an academic institution or an equivalent government, industry, or academic position.\r\nEvidence of:\r\n• Outstanding research\r\n• Leadership\r\n• Teaching excellence\n\r\n\r\nSalary is commensurate with experience and credentials and is accompanied by our generous university benefits such as tuition for self and dependents, a comprehensive insurance package (including but not limited to health, prescription, vision, dental, and life insurance), an excellent retirement plan including company contributions, parental leave, adoption reimbursement, and more. OHIO is also proud to offer wellness programs, on-site wellness facilities, and a generous employee assistance program. Additional Information is available at https://www.ohio.edu/hr/benefits/.\n\r\n\r\nTo apply, please visit our website: https://www.ohiouniversityjobs.com/postings/55481",
-"fetched": "2026-12-07",
-"posted": "2026-09-04",
-"state": "Ohio",
-"subject": "Applied Analysis",
-"type": "Tenured/Tenure-track faculty"
-},
 "28848": {
 "apply_url": "https://www.mathjobs.org/jobs/MIT/28848/apply",
 "city": "Cambridge",
@@ -2354,18 +2175,6 @@
 "state": "British Columbia",
 "subject": "",
 "type": "Postdoctoral"
-},
-"28881": {
-"apply_url": "https://www.mathjobs.org/jobs/VirginiaTech/28881/apply",
-"city": "Blacksburg",
-"country": "US",
-"deadline": "2026-10-11",
-"description": "Combinatorial Algebraic Geometry \n\r\n\r\nThe Department of Mathematics at Virginia Tech (https://www.math.vt.edu/) invites applications for a tenure-track faculty position in Combinatorial Algebraic Geometry with a start date of August 10, 2027, at its Blacksburg, VA, campus. The successful candidate will have a strong background in algebraic geometry, algebraic combinatorics, geometric representation theory, or related areas. Research interests may include, but are not limited to, classical and quantum Schubert calculus, toric and tropical geometry, and combinatorial Hodge theory.\n\r\n\r\nThis position builds on our existing strengths in algebraic combinatorics and will expand our presence in areas of algebraic geometry where combinatorial structures and computational methods play a central role. The hire will also contribute to our long-term goal of strengthening and broadening the department’s research profile in geometry and topology.\n\r\n\r\nAppointment at the rank of Assistant Professor of Mathematics is anticipated; however, exceptional candidates may be considered for appointment at the rank of Associate Professor or Professor of Mathematics. Candidates must hold a Ph.D. in Mathematics or a related field by the time of appointment and have an active research program in the area of the search. Evidence of a strong research record, including successful postdoctoral experience, is preferred. The successful candidate will be expected to establish a distinguished research program and to provide effective instruction and advising to a diverse population of undergraduate and graduate students. Additional responsibilities include travel to attend conferences and meetings, as well as service to the department, college, university and professional community. The successful candidate will have the opportunity to engage in interdisciplinary research, curriculum development, or outreach initiatives with other members of the Virginia Tech faculty. \n\r\n\r\n\r\nVirginia Tech is committed to supporting the success of its faculty members through policies that include the modification of duties, the extension of tenure clocks, mentoring, proposal-writing guidance, and dual-career accommodations, depending on individual circumstances. Interviewed candidates will meet with a work-life liaison for a confidential conversation about the details of these policies.\n\r\n\r\nThe person appointed will have the following responsibilities:\r\n- the development and maintenance of a distinguished research program with the potential for interdisciplinary impact;\r\n- the continuing development of their own scholarly activities, professional capabilities, and service to the profession;\r\n- active and effective participation in undergraduate and graduate instruction and student mentoring;\r\n- active and effective participation in department and university administrative governance; and\r\n- adherence to the responsibilities of the faculty as described by the faculty handbook \r\n( https://faculty.vt.edu/faculty-handbook.html ).\n\r\n\r\nRequired Qualifications\n\r\n\r\nTo receive consideration, applicants must have:\r\n- a Ph.D. in mathematics or a related field at the time of appointment; and\r\n- an active research program in combinatorial algebraic geometry, broadly construed.\n\r\n\r\nPreferred Qualifications\n\r\n\r\nIt is desired that candidates have:\r\n- a record of achievement, as might be demonstrated during a postdoctoral or previous faculty appointment;\r\n- a research program which draws on topics from algebraic geometry, algebraic combinatorics, Schubert Calculus, toric and tropical geometry, and related areas;\r\n- vision, creativity, and leadership skills relevant to research, instruction, and/or mentoring;\r\n- demonstrated effectiveness or interest and potential in undergraduate and graduate teaching.\n\r\n\r\n\r\nOvertime Status: Exempt: Not eligible for overtime\n\r\n\r\nAppointment Type: Regular\n\r\n\r\nSalary Information: Commensurate with experience\n\r\n\r\nHours per week: 40 hours - exempt position\n\r\n\r\nReview Date: October 11, 2026\n\r\n\r\nAdditional Information\n\r\n\r\nApplication Instructions:\n\r\n\r\nApplication materials must be submitted through both MathJobs.org and the Virginia Tech jobs/careers site. On the Virginia Tech jobs/careers site, www.jobs.vt.edu, select \"Search all Virginia Tech Jobs,\" and search for posting number 537611 or visit https://jobs.apply.vt.edu/jobs/assistant-professor-blacksburg-virginia-united-states-4c71e19f-eec1-4d05-8c91-8aa5684081b4.\n\r\n\r\nPlease include the following materials with your application: \n\r\n\r\n- Cover letter \n\r\n\r\n- Curriculum vitae (CV) \n\r\n\r\n- Research statement \n\r\n\r\n- Teaching statement\n\r\n\r\nIn addition, submit a cover letter, CV, research statement, and teaching statement through the appropriate Virginia Tech posting on www.mathjobs.org. Applicants should also arrange for 3-5 letters of recommendation, one of which to address teaching, to be submitted through mathjobs.org.\n\r\n\r\nAdditional information about position requirements and faculty responsibilities is available at Virginia Tech Human Resources and the Department of Mathematics. The Virginia Tech Faculty Handbook provides a complete description of faculty responsibilities.  \n\r\n\r\nApplications received by 11:59 p.m. Eastern Time on October 11, 2026, will receive full consideration. \n\r\n\r\nQuestions regarding the search may be directed to cag26@math.vt.edu. \n\r\n\r\nThe successful candidate will be required to have a criminal conviction check. \n\r\n\r\n\r\n\r\nAbout Virginia Tech\n\r\n\r\nDedicated to its motto, Ut Prosim (That I May Serve), Virginia Tech pushes the boundaries of knowledge by taking a hands-on, transdisciplinary approach to preparing scholars to be leaders and problem-solvers. A comprehensive land-grant institution that enhances the quality of life in Virginia and throughout the world, Virginia Tech is an inclusive community dedicated to knowledge, discovery, and creativity. The university offers more than 280 majors to a diverse enrollment of more than 36,000 undergraduate, graduate, and professional students in eight undergraduate colleges, a school of medicine, a veterinary medicine college, Graduate School, and Honors College. The university has a significant presence across Virginia, including Blacksburg, the greater Washington, D.C. area, the Health Sciences and Technology Campus in Roanoke, sites in Newport News and Richmond, and numerous Extension offices and research institutes. A leading global research institution, Virginia Tech conducts more than $650 million in research annually.\n\r\n\r\nVirginia Tech endorses and encourages participation in professional development opportunities and university shared governance.  These valuable contributions to university shared governance provide important representation and perspective, along with opportunities for unique and impactful professional development.\n\r\n\r\nVirginia Tech does not discriminate against employees, students, or applicants on the basis of age, color, disability, sex (including pregnancy), gender, gender identity, gender expression, genetic information, ethnicity or national origin, political affiliation, race, religion, sexual orientation, or military status, or otherwise discriminate against employees or applicants who inquire about, discuss, or disclose their compensation or the compensation of other employees or applicants, or on any other basis protected by law.\n\r\n\r\nIf you are an individual with a disability and desire an accommodation, please contact Sarah McDearis at sworl9@vt.edu during regular business hours at least 10 business days prior to the event.",
-"fetched": "2026-12-07",
-"posted": "2026-09-11",
-"state": "Virginia",
-"subject": "Algebraic Geometry and Combinatorics",
-"type": "Tenured/Tenure-track faculty"
 },
 "28883": {
 "apply_url": "https://www.mathjobs.org/jobs/Binghamton/28883/apply",
@@ -2942,18 +2751,6 @@
 "state": "Ontario",
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
-},
-"28986": {
-"apply_url": "https://aops-institute.breezy.hr/p/9ae4f608e31b-dean-of-mathematics",
-"city": "",
-"country": "US",
-"deadline": null,
-"description": "Who We Are \n\nAoPS Institute is a new nonprofit creating a first-of-its-kind pathway for the most mathematically advanced students in the country. We give students who are ready for college-level math years before college somewhere serious to go: a multi-year sequence of rigorous math and computer science courses, delivered by Art of Problem Solving, together with access to research, competition, and applied programs, run by world-class partners, and a community of exceptional peers. \n\n The AoPS Institute is a partial enrollment program that commits to working with students' schools to replace standard coursework and with top universities to ensure that the coursework is recognized. \n\n The AoPS Institute is designed for the most exceptional students in the country and seeks to ensure that these students have access to the program regardless of what zip code they reside in by being virtual-first, administering need-blind admissions, and offering significant financial support. \n\nWe are targeting a 2027 public launch with the first cohort beginning in the 2027-28 school year. The program is backed by AoPS and by committed philanthropic partners. \n\n The founding team for the organization is a Dean of Mathematics and a Dean of Students & COO who together report to the Board, chaired by Richard Rusczyk (Founder and CEO of AoPS) and Josh Taylor (President at Carina Initiatives). \n\nThe Role \n\nThe Dean of Mathematics owns the mathematical identity, design, and credibility of the academic programs. This is the person who knows the world of advanced mathematics education deeply (the researchers, the university departments, the competition ecosystem) and can build relationships and design experiences that make this program genuinely exceptional for the students in it. \n\nWe are looking for someone who lived this gap themselves: a mathematically extraordinary student whose local school could not serve them, who knows firsthand what it costs a family to assemble a real math education from fragments (camps, circles, online courses, a mentor who took a chance). That lived experience, more than any single credential, is what lets this Dean build the program they needed and never had. \n\nThe role has two equally important sides. One is designing and assembling the academic programs that surround the core AoPS courses and safeguarding their quality. The other is building the external relationships the program depends on: the Dean of Mathematics is a primary external face in academic and research contexts and personally carries the relationships with elite math and CS faculty, which means regular travel and sustained relationship-building. \n\nThe Dean of Mathematics reports to the Board and works in close partnership with the Dean of Students & COO.\n\nResponsibilities \nWork in partnership with AoPS on the core course catalog, providing feedback on curriculum evolution requests, instructor qualifications and selection, and assessment modification for university validation \nDesign and own the academic experiences that surround the AoPS core courses, partnering first with the strongest existing programs in the ecosystem and building original courses only where partnership cannot meet our quality bar or no partner exists \nDesign the admissions process, defining what \"ready for this program\" means and building a fair, rigorous assessment to find those students. The Dean of Mathematics owns admissions standards and assessment design; the Dean of Students & COO owns admissions operations and the applicant funnel \nOwn the key relationships with math and CS departments at elite universities such as MIT, Stanford, and Caltech, both as academic partners and as the audiences who ultimately validate the rigor of the coursework and, in turn, its standing for admissions and credit at those institutions \nBuild partnerships with organizations running research experiences for high school students (along the lines of MIT PRIMES) and expand the range of such opportunities available to Institute students \nDevelop corporate and professional partnerships with trading firms, technology companies, and others that provide students with substantive experiences beyond the classroom \nHold every catalog partner to a contractual data-and-quality schedule (enrollment, engagement, and assessment data on a defined cadence, plus syllabus and instructor visibility) \n\n\r\n\r\nSkills and Experiences Exceptional math or computer science achievement, including a PhD in mathematics or computer science \nAt or near the research frontier, and fluent in how AI is changing it \nDeep knowledge of the advanced math enrichment ecosystem: the programs, the people, the institutions \nExisting relationships in university math departments and research programs, plus the credibility to build new ones with senior faculty at the most selective institutions \nAbility to design rigorous, fair academic processes; you've built or run admissions or assessments before \nExceptional relationship-builder with researchers, faculty, and institutional partners \nStrong communicator who can represent the program credibly to mathematicians, admissions officers, and corporate partners alike \nLived this gap yourself: a mathematically extraordinary student whose local school could not serve you, with firsthand knowledge, not just empathy, for what it costs a family to assemble a real math education from fragments \nSenior leadership in an academic, research, or enrichment organization \nExperience teaching math and/or computer science to high school students \nComfortable holding prestigious external partners to contractual data and quality standards, and making the program-by-program calls about which courses the Institute credits and which it merely helps students reach. \nStartup or 0-to-1 experience preferred: you have built, or been part of building, an organization or program from nothing, and are comfortable operating without infrastructure that does not yet exist. \n\n\r\n\r\nLocation: Remote, with regular travel for partner and board meetings \n\nSalary: $200K–$250K \n\nWe value and encourage diversity and solicit applications from all qualified applicants without regard to race, color, gender, sex, age, religion, creed, national origin, ancestry, citizenship, marital status, sexual orientation, physical or mental disability, medical condition, veteran status, gender identity, genetic information, or any other characteristic protected by federal, state, or local law.",
-"fetched": "2026-12-07",
-"posted": "2026-09-22",
-"state": "Various locations",
-"subject": "",
-"type": "Student programs"
 },
 "28987": {
 "apply_url": "https://apol-recruit.ucsd.edu/JPF04662",
@@ -4233,10 +4030,6 @@
 "country": "Japan",
 "fetched": "2026-12-07"
 },
-"29175": {
-"country": "Czechia",
-"fetched": "2026-12-07"
-},
 "29176": {
 "apply_url": "https://apply.interfolio.com/195135",
 "city": "New London",
@@ -5374,10 +5167,6 @@
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
 },
-"29348": {
-"country": "Germany",
-"fetched": "2026-12-07"
-},
 "29351": {
 "apply_url": "mailto:jobs@edfinity.com",
 "city": "Austin",
@@ -5701,10 +5490,6 @@
 "state": "Ontario",
 "subject": "Statistics",
 "type": "Tenured/Tenure-track faculty"
-},
-"29393": {
-"country": "France",
-"fetched": "2026-12-07"
 },
 "29394": {
 "apply_url": "https://www.schooljobs.com/careers/susqu/jobs/5527323/assistant-professor-of-computer-science",
@@ -6528,10 +6313,6 @@
 "subject": "",
 "type": "Non tenure-track faculty"
 },
-"29523": {
-"country": "Mexico",
-"fetched": "2026-12-07"
-},
 "29524": {
 "country": "Austria",
 "fetched": "2026-12-07"
@@ -6860,18 +6641,6 @@
 "subject": "",
 "type": "Tenured/Tenure-track faculty"
 },
-"29563": {
-"apply_url": "https://www.mathjobs.org/jobs/SFUStatActSci/29563/apply",
-"city": "Burnaby",
-"country": "CA",
-"deadline": "2026-12-31",
-"description": "The OpportunityThe Department of\r\nStatistics and Actuarial Science in the Faculty of Science at Simon Fraser\r\nUniversity (SFU) invites applications for a full-time tenure-track faculty position\r\nat the rank of Assistant Professor, designated as a Canada Impact+ Emerging\r\nLeader in Inferential Machine Learning. The anticipated start date is July 1,\r\n2027.\n \nWe seek an outstanding\r\nearly-career researcher whose work bridges statistical inference and machine\r\nlearning and who can contribute to the Department’s strengths in methodological\r\nand interdisciplinary research. Candidates whose research complements existing\r\nstrengths in statistical learning, causal inference, uncertainty\r\nquantification, and related areas are especially encouraged to apply.\n \nThis position is part\r\nof SFU’s participation in the Canada Impact+ Emerging Leaders program.\r\nEligibility is limited to candidates who were working and residing outside\r\nCanada on July 3, 2026, the applicable eligibility date for this search. The\r\nsuccessful candidate must also meet the program’s definition of an Early Career\r\nResearcher. For information about SFU’s requirements for appointment at the\r\nrank of Assistant Professor, please see Article 28 of the SFUFA/SFU Collective\r\nAgreement (https://www.sfu.ca/faculty-relations/collectiveagreement.html).\n \nThe\r\nsuccessful candidate is expected to develop an internationally recognized\r\nresearch program in inferential machine learning, supervise graduate students\r\nand postdoctoral researchers, contribute to undergraduate and graduate\r\nteaching, and participate actively in the Department's growing research\r\nactivities in statistics and machine learning. The position offers\r\nopportunities for collaboration across SFU, including with researchers in\r\nmathematics, as well as computing and engineering sciences.\n \nThe Eddie Goldenberg Research Chairs of Canada program is a one-time initiative designed to\r\nsupport institutions in attracting world-leading researchers whose work\r\naddresses critical national and global challenges. The program emphasizes both\r\nresearch excellence and tangible impact. As a related program, Canada Impact+\r\nEmerging Leaders is a $120 million investment to help institutions bring more\r\ninternationally based Early Career Researchers (ECRs) to Canada. Once awarded an Eddie Goldenberg Research Chair, institutions may\r\nrequest $100,000 per year over six years to recruit an ECR,\r\nrenewable once for another six years at the same amount. The ECR must be\r\nrecruited within the same strategic priority area as the Eddie Goldenberg\r\nResearch Chair, but the ECR and Chair don't necessarily need to be in the\r\nsame discipline or research field or be aligned with the same federal research\r\nfunding agency.\n \nEmerging Leaders are expected\r\nto build new partnerships and collaborations with both Canadian and\r\ninternational entities (industry, health systems, government and not-for-profit\r\norganizations), as well as by and with Indigenous Peoples and communities, where\r\nappropriate. A core expectation is that Emerging Leaders, and their research\r\nteams, will actively translate and mobilize research outcomes into practice,\r\npolicy, and commercialization pathways that deliver measurable social and\r\neconomic benefits for Canada and the world.\n \nCanada Impact+ Emerging\r\nLeaders are intended for ECRs who are\r\ninternationally based (both working and residing outside of Canada). An ECR is\r\na researcher within five years from the date of their first research-related\r\nappointment, minus eligible delays in research, where:\n \n·      \r\nresearch-related\r\nappointments are defined as those where the individual has the autonomy to\r\nconduct research independently; and\n·      \r\nall eligible leaves\r\n(e.g., maternity, parental, medical, bereavement) are credited as twice the\r\namount of time taken, and professional leaves (e.g., training, sabbatical,\r\nadministrative) are not credited.\n \nPlease see the Eddie\r\nGoldenberg Research Chairs of Canada and Canada Impact+ Emerging Leaders\r\ncompetition website for eligibility details (https://www.canada.ca/en/impact-plus-chairs/program-details/competition/2026/apply.html). \n \nSuccessful nominees will be\r\nexpected to start their position at the host institution, on a full-time basis,\r\nby July 1, 2027.\n \nAbout the Department\r\nof Statistics and Actuarial Science and SFUThe Department of Statistics and Actuarial Science was\r\ncreated in 2001 and has since grown into a dynamic group of approximately 530\r\nundergraduate students, 62 graduate students, and 27 faculty members.\r\nStatistics and Actuarial Science faculty have earned a national and\r\ninternational reputation for work in applied and theoretical statistics,\r\nactuarial science, and, more recently, data science and machine learning. The\r\ndepartment is home to internationally recognized researchers and to the Canadian\r\nStatistical Sciences Institute. The successful candidate will join a dynamic\r\nresearch environment with opportunities to collaborate across the university,\r\nincluding with the Eddie Goldenberg Research Chair of Canada in Advanced\r\nDigital Technologies for Fusion Energy. We foster a collaborative and supportive research environment and\r\nmaintain strong connections with industry, government, and academic partners.\n \nSFU,\r\nCanada’s engaged university, sits at the intersection of innovative education,\r\ncutting-edge research, and community outreach. Designated Canada’s top\r\ncomprehensive university in Maclean’s University Rankings, SFU has ten\r\nfaculties and 37,000 students. It is also home to Western Canada’s first new\r\nMedical School in 50 years, which began admitting students in 2026. SFU is one\r\nof Canada's fastest-growing research universities, with a 144% increase in\r\nsponsored research income over the past 10 years, reaching $286 million in\r\n2024/25.\n \nWith\r\nthree campuses located in beautiful British Columbia’s largest\r\nmunicipalities—Vancouver, Burnaby, and Surrey—our students, faculty, and staff\r\nare privileged to live, work, and play on the traditional unceded territories\r\nof the xʷməθkʷəy̓əm (Musqueam), Sḵwx̱wú7mesh Úxwumixw (Squamish), səl̓ilw̓ətaʔɬ\r\n(Tsleil-Waututh), q̓íc̓əy̓ (Katzie), kʷikʷəƛ̓əm (Kwikwetlem), Qayqayt,\r\nKwantlen, Semiahmoo and Tsawwassen Peoples. SFU is an equity\r\nemployer and strongly encourages applications from all qualified individuals\r\nincluding women, Indigenous Peoples, racialized persons, people of all sexual\r\norientations and gender identities, persons with disabilities, and others who\r\nmay contribute to the further diversification of the University.\n \nQualificationsThe successful candidate must:\n \n·      \r\nHold a PhD in\r\nStatistics, Computer Science, Machine Learning, Data Science, or a closely\r\nrelated field by the anticipated start date. The PhD is a requirement of Simon Fraser University and not of the\r\nCanada Impact+ Emerging Leaders program.\n·      \r\nQualify as an Early\r\nCareer Researcher under the Canada Impact+ Emerging Leaders program.\n·      \r\nDemonstrate a record\r\nof research excellence, or exceptional promise of achieving research\r\nexcellence, as evidenced by the quality, originality, and potential impact of\r\nresearch outputs and scholarly contributions appropriate to the candidate’s\r\ncareer stage and opportunities.\n·      \r\nShow strong potential\r\nto establish, lead, and sustain an internationally recognized and externally\r\nfunded research program.\n·      \r\nDemonstrate\r\nexcellence, or strong potential for excellence, in teaching, supervision, and\r\nmentorship at the undergraduate and graduate levels.\n·      \r\nEffectively teach\r\ncourses within the Department’s undergraduate and graduate programs and\r\ncontribute to curriculum development.\n·      \r\nDemonstrate the\r\nability to work collaboratively and contribute positively to an inclusive\r\nacademic environment.\n \nThe following will be considered assets:\n \n·      \r\nResearch expertise at\r\nthe intersection of statistical machine learning and physical sciences,\r\nincluding applications in areas such as nuclear science or related domains.\n·      \r\nPotential for successful\r\ninterdisciplinary collaboration and the translation of research into broader\r\nscientific, societal, or industrial impact.\n·      \r\nExperience building\r\ninclusive research, training, and mentoring environments.\n \nHow to ApplyAll application materials should be submitted\r\nthrough MathJobs: https://www.mathjobs.org/jobs/list/29563. General inquiries about the position can be directed to Caitlin Chow.\n \nTo apply, applicants should\r\nprovide:\n \n·       A concise cover letter (1–2 pages) explaining\r\ntheir interest in the position and addressing the full scope of the job\r\nrequirements. Within the cover letter, applicants are invited to describe their\r\nexperience or plans for supporting inclusive teaching, research, mentoring,\r\nservice, and respectful and collegial learning and working environments.\n·       A current curriculum vitae, including details\r\nof their research and teaching, scholarly record, funding, and collaborations\r\nor partnerships.\n·       A concise research statement articulating\r\ntheir current and future research plans (maximum 2 pages).\n·       A teaching statement describing their teaching\r\nphilosophy and experience, including their past or potential contributions to\r\nfostering a welcoming and supportive community for all, particularly\r\nindividuals from underrepresented, equity-seeking, and rights-seeking\r\npopulations (maximum 2 pages).\n·       Names and contact information for three\r\nreferees who can comment on their suitability for the position, one of whom can\r\nspeak to their teaching ability. Reference letters will be requested directly\r\nfrom referees for applicants who advance in the search.\n \nApplicants\r\nmust complete the Applicant\r\nDemographic Survey\r\nadministered by SFU’s CRC Lead. Applicants who do not complete the Applicant\r\nDemographic Survey will not be considered for this position.\n \nWe recognize that alternative career paths\r\nand/or career interruptions (e.g. parental leave, leave due to illness,\r\nresearch delays due to COVID-19) can impact research achievements, and we are\r\ncommitted to ensuring that these are taken into careful consideration. Applicants\r\nare encouraged to highlight in their application how alternative paths and/or\r\ninterruptions have impacted them.\n \nFull consideration will be given to applications\r\nreceived by December 31, 2026. Applications received after this date may\r\nbe reviewed if the position is still open. The successful candidate will be\r\nexpected to start their position at SFU, on a full-time basis, by July 1, 2027.\n \nWe are committed to ensuring that the application and\r\ninterview process is accessible to all applicants. If you require assistance or\r\naccommodations at any point during the application and hiring process, please contact Suman Jiwani at SFU’s Equity Office.\n \nThis faculty appointment\r\nis contingent upon the nominee being approved for a Canada Impact+ Emerging\r\nLeaders award and is subject to the availability of funding and final approval\r\nby the University Board of Governors and the Tri-agency Institutional Programs\r\nSecretariat (TIPS). The Emerging Leaders award is tenable for six years,\r\nsubject to the chairholder fulfilling their reporting and evaluation\r\nrequirements. The chair will be evaluated by external reviewers and TIPS by the\r\nend of Year 5 to determine whether an additional six-year extension\r\nis warranted. Full program details can be found on the program’s website (https://www.canada.ca/en/impact-plus-chairs/program-details/competition/2026/apply.html). The tenure-track faculty appointment\r\nis separate from the term of the award.\n \nAll qualified\r\ncandidates are encouraged to apply; however, Canadian citizens and permanent residents\r\nwill be given priority.\n \nSalary and BenefitsFaculty salaries at SFU are based on the salary scales\r\nbargained between the University and the SFU Faculty Association. A reasonable\r\nestimate of the salary range for this role at the Assistant Professor rank is\r\n$144,700 to $173,322, depending on experience and is inclusive of a market\r\ndifferential.\n \nSFU offers several\r\nbenefits and services aimed at creating a more inclusive and accessible campus\r\ncommunity for faculty; please see the Faculty Relations, Benefits and Services page for more details.\r\nIf you have questions about SFU benefits, services, or accommodation policies,\r\nplease contact a Faculty Relations Advisor. The successful\r\ncandidate will be a member of the Simon Fraser University Faculty Association\r\n(SFUFA).\n \nPrivacy Notice\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\nPersonal information that forms part of an application is\r\ncollected under the general authority of the Freedom of Information and\r\nProtection of Privacy Act, applicable University Policies, and the SFUFA/SFU Collective\r\nAgreement. For further details see the full Collection\r\nNotice.",
-"fetched": "2026-12-07",
-"posted": "2026-11-17",
-"state": "British Columbia",
-"subject": "statistics",
-"type": "Tenured/Tenure-track faculty"
-},
 "29564": {
 "apply_url": "https://mines.wd1.myworkdayjobs.com/en-US/Mines_Careers/details/Teaching-Assistant-Professor-or-Teaching-Associate-Professor--Applied-Mathematics-and-Statistics-Department_JR110358",
 "city": "Golden",
@@ -7011,10 +6780,6 @@
 "state": "Ontario",
 "subject": "Mathematics",
 "type": "Non tenure-track faculty"
-},
-"29578": {
-"country": "Mexico",
-"fetched": "2026-12-07"
 },
 "29579": {
 "apply_url": "https://recruit.apo.ucla.edu/JPF11446",
@@ -7668,30 +7433,6 @@
 "state": "Minnesota",
 "subject": "",
 "type": "Postdoctoral"
-},
-"29664": {
-"apply_url": "https://apply.interfolio.com/196229",
-"city": "Nashville",
-"country": "US",
-"deadline": "2026-12-15",
-"description": "College of Connected Computing \nTenure-track Assistant Professor\n\nVanderbilt University invites applications for multiple tenure-track Assistant Professor positions in computing and related disciplines. New faculty will join Vanderbilt’s new College of Connected Computing, founded on a “computing for all” vision that brings computer science, data science, and artificial intelligence together with a growing set of interdisciplinary areas, such as computational biology, human-computer interaction, computing + society, and computational mind and behavior. Learn more about the College and its research at computing.vanderbilt.edu.\n\r\nSuccessful applicants are expected to develop vigorous, externally funded research programs, teach at the undergraduate and graduate levels, and mentor doctoral students. The search will place particular emphasis on candidates’ potential to secure external research funding from federal agencies, foundations, industry, or other sources.\n\r\nEvery assistant professor joins an area with tenured colleagues, receives named faculty mentors, and is supported by a start-up package that includes guaranteed doctoral student funding.\n\r\nThis is an open search in all areas of computing research, with particular interest in the following six broad areas:\n\r\n1.      Physical Intelligence. Robotics, embodied and physical AI, computer vision, robot learning, and autonomous systems, including autonomy in cities and other complex real-world environments.\n\r\n2.      Foundations of Computing. Theoretical computer science, quantum algorithms and quantum information, optimization, statistics and probabilistic machine learning, numerical and scientific machine learning, and formal methods, with opportunities for courtesy appointments in Mathematics.\n\r\n3.      Humans, Computing & Society. Computational mind and behavior, including the computational principles underlying perception, cognition, emotion, language, and social interaction at the brain and behavioral levels; human-computer interaction, including human-centered AI, interactive technologies for civic life, learning, work, health, and accessibility; and computing + society, including how computing and society shape one another across culture, organizations, policy, and infrastructure.\n\r\n4.      Secure & Trustworthy Systems. Security across systems, networks, and software; applied cryptography; usable security and privacy; security of cyber-physical systems and urban infrastructure; and verification of critical and learning-enabled systems.\n\r\n5.      AI in Education and Computational Learning Technologies. Artificial intelligence in education; learning analytics and educational data mining; human-centered design of computational learning technologies; adaptive and personalized learning technologies; technologies for self-regulated and collaborative learning; AI and computer science education; AI-based educational measurement and assessment; and AI-enabled training and upskilling, with the possibility of joint appointments with Peabody College.\n\r\n6.      Computational Biology. Genomics and bioinformatics algorithms, systems biology, biomedical informatics and natural language processing, AI for health, and other computational approaches to biological and biomedical data. New faculty join a growing group of senior computational biologists in the College.\n\r\nWe welcome applications across computing, including work that spans or extends beyond the areas listed above. To facilitate review, identify one of the six areas as your primary review area in your cover letter, choosing the closest fit. You may also identify a secondary area and briefly explain the connections. Submit only one application to the appropriate rank-specific search; the College will coordinate review across areas as appropriate.\n\r\nVanderbilt University is a private research university located on 330 park-like acres on the western edge of downtown Nashville, Tennessee. Nashville is a regional center for culture and technology that has grown alongside the university since Vanderbilt’s founding in 1873.\n\n\r\n          \r\n            \r\n              Qualifications\r\n            \r\n            Candidates must hold a Ph.D. in computing or a related field, including computer science, data science, artificial intelligence, human-computer interaction, information science, engineering, mathematics, statistics, and the behavioral, social, learning, and life sciences, by the start date. Candidates must demonstrate a record of peer-reviewed scholarship and the potential to develop an independent, influential research program in computing or at the intersection of computing and another discipline. We welcome interest in interdisciplinary collaboration.\n\n\r\n          \n\r\n        \n\r\n\r\n        \r\n        \r\n          \r\n            \r\n              Application Instructions\r\n            \r\n            Apply through Interfolio at https://apply.interfolio.com/196229. Please refer to Interfolio for guidance on application materials.\nSubmit the following materials via Interfolio:\n\r\n•    Cover letter (one page). Identify your primary review area and any secondary area, explain your interest in Vanderbilt, and describe how your proposed research and teaching would contribute to the College.\n\r\n•    Curriculum vitae.\n\r\n•    Research statement (maximum five pages, excluding references). Concisely describe your most significant research contributions and future research agenda, including plans for external research support. Shorter statements are welcome.\n\r\n•    Teaching statement (maximum two pages). Describe your approach to teaching and mentoring, relevant experience, and future plans.\n\r\n•    Service statement (maximum two pages). The service statement should describe any service experience and your interests in activities such as professional service, outreach, or support for students and colleagues.\n\r\n•    Three representative publications or preprints.\n\r\n•    Teaching evaluations, if available.\n\r\n•    Three to five references. Submit names, affiliations, and email addresses for three to five references. **References will be contacted automatically, via Interfolio, to request confidential letters of recommendation upon submission of your application.**\n\r\nReview of applications will begin immediately. Complete applications, including reference contact details, received by December 15, 2026 will receive full consideration; review will continue on a rolling basis until the positions are filled. The anticipated start date is August 2027, although later start dates can be arranged. For inquiries, including questions about the appropriate rank-specific search, please contact cccfacultyaffairs@vanderbilt.edu.",
-"fetched": "2026-12-07",
-"posted": "2026-12-02",
-"state": "Tennessee",
-"subject": "",
-"type": "Tenured/Tenure-track faculty"
-},
-"29665": {
-"apply_url": "https://apply.interfolio.com/196244",
-"city": "Nashville",
-"country": "US",
-"deadline": "2026-12-15",
-"description": "College of Connected Computing\nTenured Associate Professor or Full Professor\n\nVanderbilt University invites applications for multiple tenured Associate or Full Professor positions in computing and related disciplines. New faculty will join Vanderbilt’s new College of Connected Computing, founded on a “computing for all” vision that brings computer science, data science, and artificial intelligence together with a growing set of interdisciplinary areas, such as computational biology, human-computer interaction, computing + society, and computational mind and behavior. Learn more about the College and its research at computing.vanderbilt.edu. \n\nSenior faculty will have the opportunity to shape the College’s research agenda, build collaborative research programs, and develop its undergraduate and graduate programs. They are expected to teach at the undergraduate and graduate levels, mentor junior faculty and doctoral students, and contribute leadership appropriate to their rank and expertise. \n\nThis is an open search in all areas of computing research, with particular interest in the following six broad areas: \n\n1.      Physical Intelligence. Robotics, embodied and physical AI, computer vision, robot learning, and autonomous systems, including autonomy in cities and other complex real-world environments. Senior faculty will help anchor a new shared robotics facility. \n\n2.      Foundations of Computing. Theoretical computer science, quantum algorithms and quantum information, optimization, statistics and probabilistic machine learning, numerical and scientific machine learning, and formal methods, with opportunities for courtesy appointments in Mathematics. We particularly seek a senior scholar in quantum computing to anchor the area and connect it to Vanderbilt’s planned quantum initiatives. \n\n3.      Humans, Computing & Society. Computational mind and behavior, including the computational principles underlying perception, cognition, emotion, language, and social interaction at the brain and behavioral levels; human-computer interaction, including human-centered AI, interactive technologies for civic life, learning, work, health, and accessibility; and computing + society, including how computing and society shape one another across culture, organizations, policy, and infrastructure. \n\n4.      Secure & Trustworthy Systems. Security across systems, networks, and software; applied cryptography; usable security and privacy; security of cyber-physical systems and urban infrastructure; and verification of critical and learning-enabled systems. \n\n5.      AI in Education and Computational Learning Technologies. Artificial intelligence in education; learning analytics and educational data mining; human-centered design of computational learning technologies; adaptive and personalized learning technologies; technologies for self-regulated and collaborative learning; AI and computer science education; AI-based educational measurement and assessment; and AI-enabled training and upskilling, with the possibility of joint appointments with Peabody College. We seek a senior scholar to lead and build this new area. \n\n6.      Computational Biology. Genomics and bioinformatics algorithms, systems biology, biomedical informatics and natural language processing, AI for health, and other computational approaches to biological and biomedical data. \n\nWe welcome applications across computing, including work that spans or extends beyond the areas listed above. To facilitate review, identify one of the six areas as your primary review area in your cover letter, choosing the closest fit. You may also identify a secondary area and briefly explain the connections. Submit only one application to the appropriate rank-specific search; the College will coordinate review across areas as appropriate. \n\nVanderbilt University is a private research university located on 330 park-like acres on the western edge of downtown Nashville, Tennessee. Nashville is a regional center for culture and technology that has grown alongside the university since Vanderbilt’s founding in 1873. \n\nQualifications \n\nCandidates must hold a Ph.D. in computing or a related field, including computer science, data science, artificial intelligence, human-computer interaction, information science, engineering, mathematics, statistics, and the behavioral, social, learning, and life sciences. Candidates must have a record of achievement commensurate with appointment as an Associate or Full Professor with tenure at Vanderbilt. We welcome applicants from universities, industry, and national laboratories. \n\nCandidates must have a strong record of peer-reviewed publications and should demonstrate collaborative research and mentoring accomplishments appropriate to their rank and professional setting. \n\nA strong, sustained record of securing external research funding will be a major consideration in this search. We welcome candidates supported by federal agencies, foundations, industry, or other sources as we build a robust funding portfolio across the College. \n\nApplication Instructions \n\nApply through Interfolio at https://apply.interfolio.com/196244. Please refer to Interfolio for application material guidance.\n\nSubmit the following materials via Interfolio:\n\r\n•    Cover letter (one page). Identify your primary review area and any secondary area, explain your interest in Vanderbilt, and describe the research, collaborations, or academic programs you would help develop.\n\r\n•    Curriculum vitae.\n\r\n•    Research statement (maximum five pages, excluding references). Concisely describe your most significant research contributions and future research agenda, including plans for external research support. Shorter statements are welcome.\n\r\n•    Teaching statement (maximum two pages). Describe your approach to teaching and mentoring, relevant experience, and future plans.\n\r\n•    Service statement (maximum two pages). The service statement should describe your service and leadership contributions to your institution, profession, or broader community, such as committee work, editorial or conference service, professional society activities, or outreach.\n\r\n•    Teaching evaluations, if available.\n\r\n•    Contact details for three to five references. Provide names, affiliations, and email addresses.\n\r\nSubmit reference contact details with your application; reference letters are not required at the time of submission. References will be contacted only with your permission.\n\r\nReview of applications will begin immediately. Complete applications, including reference contact details, received by December 15, 2026 will receive full consideration; review will continue on a rolling basis until the positions are filled. The anticipated start date is August 2027, although later start dates can be arranged. For inquiries, including questions about the appropriate rank-specific search, please contact cccfacultyaffairs@vanderbilt.edu.",
-"fetched": "2026-12-07",
-"posted": "2026-12-02",
-"state": "Tennessee",
-"subject": "",
-"type": "Tenured & Senior faculty"
 },
 "29666": {
 "apply_url": "https://apptrkr.com/10005620",
