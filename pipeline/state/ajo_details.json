@@ -1,14 +1,4 @@
 {
-"21540": {
-"country": "Switzerland",
-"fetched": "2026-12-07",
-"skip": true
-},
-"21542": {
-"country": "Switzerland",
-"fetched": "2026-12-07",
-"skip": true
-},
 "23970": {
 "country": "Hong Kong",
 "fetched": "2026-12-07",
@@ -144,11 +134,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"31740": {
-"country": "Taiwan",
-"fetched": "2026-12-07",
-"skip": true
-},
 "31751": {
 "country": "Hong Kong",
 "fetched": "2026-12-07",
@@ -280,11 +265,6 @@
 },
 "32135": {
 "country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32143": {
-"country": "Australia",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -999,11 +979,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32581": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
 "32583": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -1015,11 +990,6 @@
 "skip": true
 },
 "32588": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"32589": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -1897,18 +1867,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"32845": {
-"apply_url": "https://academicjobsonline.org/ajo/jobs/32845/apply",
-"city": "Stanford",
-"country": "US",
-"deadline": "2026-11-15",
-"description": "The Department of Statistics at Stanford University seeks applicants for a non-tenure track Stein Fellow position, for two years with possible extension to three years.\n\r\n\r\nThe Stein Fellowship is designed to be a career building step for new scholars. Our intention is to develop the next generation of leaders in statistics and related disciplines by offering a unique opportunity for the best young scholars to develop their expertise in both teaching and research. Opportunities will be offered for the fellow to participate in some of the department's on-going research projects on statistical theory & methods as well as their applications to diverse subject areas. The Stein Fellow will have a light teaching load -- two one quarter courses will be taught each academic year.\n\r\n\r\nApplicants should have demonstrated strong research abilities and exhibit a commitment to teaching and mentoring. The successful candidate must have a Ph.D. in statistics, data science, computer science, mathematics, or a related discipline at the time of appointment. The appointment is expected to begin on September 1, 2027.\n\r\n\r\nCandidates should apply through Academic Jobs Online and submit: \n\r\n\r\n● A cover letter\n\r\n\r\n● Curriculum vitae (including a complete publication list)\n\r\n\r\n● Research statement (2 pages, not including references)\n\r\n\r\n● Teaching statement (1 page, not including references)\n\r\n\r\n● Up to 2 representative publications or preprints\n\r\n\r\n● Names of three references who may be contacted upon submission of application\n\r\n\r\n\r\nApplications must be received by November 15, 2026, to be guaranteed consideration.\n\r\n\r\nFurther information on Stanford’s Department of Statistics and other related searches may be found at https://statistics.stanford.edu/. Inquiries may be directed to search@stat.stanford.edu.\n\r\n\r\nThe expected base salary range for this position is $96,500 - $112,500.\r\n \r\nStanford University has provided a pay range representing its good faith estimate of what the University reasonably expects to pay the position upon hire. The pay offered to the selected candidate will be determined based on factors including (but not limited to) the qualifications of the selected candidate, budget availability, and internal equity.\r\n \r\nStanford is an equal employment opportunity and affirmative action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by law. Stanford welcomes applications from all who would bring additional dimensions to the University’s research, teaching and clinical missions. Consistent with its obligations under the law, the University will provide reasonable accommodations to applicants and employees with disabilities. Applicants requiring a reasonable accommodation for any part of the application or hiring process should contact disability.access@stanford.edu.",
-"fetched": "2026-12-07",
-"posted": "2026-09-25",
-"state": "California",
-"subject": "Statistics / Statistics; Probability",
-"type": "Fellowship or award"
-},
 "32846": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -2495,11 +2453,6 @@
 "skip": true
 },
 "33021": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33023": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -3144,11 +3097,6 @@
 "fetched": "2026-12-07",
 "skip": true
 },
-"33183": {
-"country": "Israel",
-"fetched": "2026-12-07",
-"skip": true
-},
 "33185": {
 "country": "US",
 "fetched": "2026-12-07",
@@ -3293,11 +3241,6 @@
 },
 "33220": {
 "country": "CA",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33221": {
-"country": "Switzerland",
 "fetched": "2026-12-07",
 "skip": true
 },
@@ -3457,11 +3400,6 @@
 "skip": true
 },
 "33269": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33270": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -4267,21 +4205,6 @@
 "skip": true
 },
 "33474": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33475": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33476": {
-"country": "US",
-"fetched": "2026-12-07",
-"skip": true
-},
-"33477": {
 "country": "US",
 "fetched": "2026-12-07",
 "skip": true
@@ -5208,11 +5131,6 @@
 "33694": {
 "country": "The Republic of",
 "fetched": "2026-12-22",
-"skip": true
-},
-"33695": {
-"country": "US",
-"fetched": "2026-12-17",
 "skip": true
 },
 "33696": {
